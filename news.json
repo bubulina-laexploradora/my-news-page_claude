@@ -1,134 +1,126 @@
 {
-  "lastUpdated": "2026-12-18T15:29:02.132Z",
+  "lastUpdated": "2026-12-18T20:10:19.751Z",
   "regions": {
     "🌍 Global": [
+      {
+        "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+        "link": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/world",
+        "summary": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the fo…",
+        "pubDate": "Fri, 18 Dec 2026 19:57:35 GMT"
+      },
+      {
+        "title": "Serbia raises death toll from arms factory explosions to 16 people",
+        "link": "https://www.aljazeera.com/news/2026/12/18/serbia-raises-death-toll-from-arms-factory-explosions-to-16-people?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+        "sourceUrl": "https://www.aljazeera.com",
+        "summary": "Searches continue as European experts assess whether evacuated residents can safely return home.",
+        "pubDate": "Fri, 18 Dec 2026 19:47:42 +0000"
+      },
+      {
+        "title": "Woman in life-threatening condition after injury on ride at Glasgow indoor carnival",
+        "link": "https://www.theguardian.com/uk-news/2026/dec/18/glasgow-indoor-carnival-evacuated-after-people-injured-on-ride",
+        "source": "Patrick Greenfield",
+        "sourceUrl": "https://www.theguardian.com/world",
+        "summary": "Two others also in hospital after incident at Scottish Event Campus where Irn-Bru Carnival was taking place A woman is in a life-threatening condition after being injured on a ride…",
+        "pubDate": "Fri, 18 Dec 2026 19:39:25 GMT"
+      },
+      {
+        "title": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+        "link": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+        "source": "Nick Robins-Early",
+        "sourceUrl": "https://www.theguardian.com/world",
+        "summary": "Exclusive: Neel Nanda believes industry is advancing too fast and risks losing ability to monitor how AI models operate I’m resigning from Google DeepMind. We must slow AI developm…",
+        "pubDate": "Fri, 18 Dec 2026 19:37:05 GMT"
+      },
+      {
+        "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+        "link": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+        "source": "Tiago Rogero South America correspondent",
+        "sourceUrl": "https://www.theguardian.com/world",
+        "summary": "Flooding caused by the climate phenomenon has also displaced more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced mo…",
+        "pubDate": "Fri, 18 Dec 2026 19:23:13 GMT"
+      },
+      {
+        "title": "First-edition copy of Copernicus’s landmark 1543 book found 30 years after being stolen",
+        "link": "https://www.theguardian.com/books/2026/dec/18/copernicus-first-edition-book-found",
+        "source": "Jakub Krupa",
+        "sourceUrl": "https://www.theguardian.com/world",
+        "summary": "On the Revolutions of the Heavenly Spheres recovered in London after allegedly being smuggled from Poland in 1998 A first-edition copy of Nicolaus Copernicus’s 1543 masterpiece tha…",
+        "pubDate": "Fri, 18 Dec 2026 19:16:22 GMT"
+      },
+      {
+        "title": "First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment",
+        "link": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment",
+        "source": "Priya Bharadia",
+        "sourceUrl": "https://www.theguardian.com/world",
+        "summary": "Film’s costume designer had said an outfit worn by Timothée Chalamet had been inspired by one belonging to the exiled Tibetan spiritual leader Early screenings in China of Dune: Pa…",
+        "pubDate": "Fri, 18 Dec 2026 19:13:43 GMT"
+      },
+      {
+        "title": "Mauritius agrees ‘roadmap’ with UK over Chagos islands: PM",
+        "link": "https://www.aljazeera.com/news/2026/12/18/mauritius-agrees-roadmap-with-uk-over-chagos-islands-pm?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+        "sourceUrl": "https://www.aljazeera.com",
+        "summary": "US opposition stalled a deal for UK to return the islands to Mauritius and lease back military base.",
+        "pubDate": "Fri, 18 Dec 2026 18:50:52 +0000"
+      },
+      {
+        "title": "Protesters rally outside Israeli Embassy in Kathmandu",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-nepal-protests-israel-un-peacekeepers-killed-syria?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+        "sourceUrl": "https://www.aljazeera.com",
+        "summary": "Protesters gathered outside Israel’s embassy in Kathmandu after an Israeli artillery strike killed four Nepalese troops.",
+        "pubDate": "Fri, 18 Dec 2026 18:46:43 +0000"
+      },
+      {
+        "title": "Q&A: US envoy Tom Barrack discusses Iraq’s disarmament plan with Al Jazeera",
+        "link": "https://www.aljazeera.com/news/2026/12/18/qa-us-envoy-tom-barrack-discusses-iraqs-disarmament-plan-with-al-jazeera?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+        "sourceUrl": "https://www.aljazeera.com",
+        "summary": "Special envoy to Iraq and Syria says US seeks to 'encourage, assist and usher, not to control' Iraqi government.",
+        "pubDate": "Fri, 18 Dec 2026 18:45:27 +0000"
+      },
+      {
+        "title": "Ousted Netanyahu calls new protest following violent rally in Jerusalem",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObTVpWm81ZWc1REVRaXQ1UDlLTGxwcTJ0aFpFYzg4TWtpRG51MW85VGhQaWtITXhEcW5hb0xoSllJN0NlU3dlSzhldmNlUlRUUjVkdVRJLTVTakREQXRhdXF0VTVKRmNGNjhFNmNibmQ1TVdQMDY1RlVHZFZYMHdyV1dkdEgxUUxDa0J6SXFRYWR4dnExZFJZbjNrc9IBoAFBVV95cUxQUEVQNURud0pJSzRHQjhvOEVlUFNvdWFmNmkwUV9weW9iRnNGdHVnczRyZVY0b2NhSE4wQ0hCZFNWNWhERF8wU1owU1VGSjJNVjQ0VlpIQXpiVE56bHdKQlkzUUlrc2YwNzdmTU5rVWdscHVHdkZhajNOV1dXR1k5ZXNjY0RNaTBOZC1iTjhHdFY1dGJoTi10S1BGeWljbWV5?oc=5",
+        "source": "Al Jazeera",
+        "sourceUrl": "https://news.google.com/topics/CAAqKggKIiRDQkFTRlFvSUwyMHZNRGx1YlY4U0JXVnVMVlZUR2dKVlV5Z0FQAQ?hl=en-US&gl=US&ceid=US:en",
+        "summary": "Ousted Netanyahu calls new protest following violent rally in Jerusalem Al Jazeera Analysis • Netanyahu's last resort: Unleashing Kahanist mobs on Israel's Arabs Haaretz Security C…",
+        "pubDate": "Fri, 18 Dec 2026 18:36:34 GMT"
+      },
+      {
+        "title": "Israeli military to remain in Gaza ‘a very long time’: Eisenkot",
+        "link": "https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+        "sourceUrl": "https://www.aljazeera.com",
+        "summary": "New government to keep troops in the war-torn enclave until objectives, including destruction of Hamas, have been met.",
+        "pubDate": "Fri, 18 Dec 2026 18:23:18 +0000"
+      },
       {
         "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
         "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
         "source": "BBC News",
         "sourceUrl": "https://www.bbc.co.uk/news/world",
         "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-        "pubDate": "Fri, 18 Dec 2026 15:16:26 GMT"
+        "pubDate": "Fri, 18 Dec 2026 18:22:59 GMT"
       },
       {
-        "title": "Britain can’t be a ‘museum state’, says PM as he denies rift with king over Lords reform – UK politics live",
-        "link": "https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates",
-        "source": "Taz Ali (now) and Frances Mao (earlier)",
-        "sourceUrl": "https://www.theguardian.com/world",
-        "summary": "The prime minister wants to replace the House of Lords with an indirectly elected senate of nations as part of his 10-year plan Zack Polanksi said the king made a “huge mistake” in…",
-        "pubDate": "Fri, 18 Dec 2026 15:07:10 GMT"
-      },
-      {
-        "title": "Shipwreck off Italy’s Lampedusa kills at least 15 migrants",
-        "link": "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants?traffic_source=rss",
-        "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-        "sourceUrl": "https://www.aljazeera.com",
-        "summary": "Dinghy with 49 aboard set off from Libya before hitting rocks off the Italian island.",
-        "pubDate": "Fri, 18 Dec 2026 14:55:45 +0000"
-      },
-      {
-        "title": "Al Jazeera tracks growth of Israeli weapons factories overseas",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/al-jazeera-tracks-growth-of-israeli-weapons-factories-overseas?traffic_source=rss",
-        "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-        "sourceUrl": "https://www.aljazeera.com",
-        "summary": "Al Jazeera tracks growth of Israeli weapons factories overseas.",
-        "pubDate": "Fri, 18 Dec 2026 14:46:22 +0000"
-      },
-      {
-        "title": "US man who faced nine execution dates told by judge he can walk free from court",
-        "link": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/world",
-        "summary": "Richard Glossip was convicted of murder in 1997 and his battle to prove his innocence had received celebrity backing.",
-        "pubDate": "Fri, 18 Dec 2026 14:43:54 GMT"
-      },
-      {
-        "title": "German states appoint working group to examine banning the AfD",
-        "link": "https://www.theguardian.com/world/2026/dec/18/german-states-working-group-ban-the-afd",
-        "source": "Kate Connolly in Berlin",
-        "sourceUrl": "https://www.theguardian.com/world",
-        "summary": "Twelve of the 16 federal states vote in the Bundesrat to explore constitutional grounds for a prohibition of far-right party Germany’s federal states have voted in favour of examin…",
-        "pubDate": "Fri, 18 Dec 2026 14:39:08 GMT"
-      },
-      {
-        "title": "Union accuses ministers of going back on plan to give BBC staff place on the board",
-        "link": "https://www.theguardian.com/media/2026/dec/18/union-accuses-ministers-of-going-back-on-plan-to-give-bbc-staff-place-on-the-board",
-        "source": "Michael Savage Media editor",
-        "sourceUrl": "https://www.theguardian.com/world",
-        "summary": "The NUJ said the government had missed an opportunity to make the corporation more representative Ministers have been accused of reneging on their support to give BBC workers a pla…",
-        "pubDate": "Fri, 18 Dec 2026 14:26:02 GMT"
-      },
-      {
-        "title": "Recent bans over lobbying rules puts behaviour of peers at heart of Lords debate",
-        "link": "https://www.theguardian.com/politics/2026/dec/18/bans-lobbying-rules-behaviour-peers-heart-of-lords-debate",
-        "source": "Rob Evans and Henry Dyer",
-        "sourceUrl": "https://www.theguardian.com/world",
-        "summary": "Peers are free to earn income from other roles and there is concern conflicts of interest are not properly regulated UK politics live – latest updates What’s in Burnham’s 10-year p…",
-        "pubDate": "Fri, 18 Dec 2026 14:23:03 GMT"
-      },
-      {
-        "title": "Garbage piles up in Beirut amid Hezbollah protests",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/garbage-piles-up-in-beirut-amid-hezbollah-protests?traffic_source=rss",
-        "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-        "sourceUrl": "https://www.aljazeera.com",
-        "summary": "Political tensions between Hezbollah and the Lebanese government have triggered a garbage crisis in Beirut.",
-        "pubDate": "Fri, 18 Dec 2026 14:22:23 +0000"
-      },
-      {
-        "title": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
-        "link": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/world",
-        "summary": "The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.",
-        "pubDate": "Fri, 18 Dec 2026 14:21:37 GMT"
-      },
-      {
-        "title": "IPL vs PSL: The battle for cricket’s biggest stars",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/ipl-vs-psl-the-battle-for-crickets-biggest-stars?traffic_source=rss",
-        "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-        "sourceUrl": "https://www.aljazeera.com",
-        "summary": "The Pakistan Super League is attracting major international cricket stars with lucrative deals.",
-        "pubDate": "Fri, 18 Dec 2026 14:18:33 +0000"
-      },
-      {
-        "title": "I went undercover at a Chinese-owned warehouse in the UK. This is what I saw",
-        "link": "https://www.theguardian.com/business/2026/dec/18/shifts-pay-uk-chinese-warehouses",
-        "source": "Simon Goodley",
-        "sourceUrl": "https://www.theguardian.com/world",
-        "summary": "Guardian reporter finds agency staff working shattering hours at facility run by Shein and TikTok Shop supplier UK workers in Chinese-owned warehouses deprived of pay and asked to…",
-        "pubDate": "Fri, 18 Dec 2026 14:10:08 GMT"
-      },
-      {
-        "title": "German states back commission to assess possible ban on far-right AfD",
-        "link": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/world",
-        "summary": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
-        "pubDate": "Fri, 18 Dec 2026 14:01:45 GMT"
-      },
-      {
-        "title": "Attempt to widen eligibility of Australia’s PBS subsidy for weight loss drug Wegovy rejected",
-        "link": "https://www.theguardian.com/science/2026/dec/19/glp-1-drugs-obesity-weight-loss-wegovy-rejected",
-        "source": "Tess Ikonomou",
-        "sourceUrl": "https://www.theguardian.com/world",
-        "summary": "Use of GLP-1 drugs to manage obesity will continue at Australians’ own cost as manufacturer calls decision ‘disappointing’ Get our breaking news email, free app or daily news podca…",
-        "pubDate": "Fri, 18 Dec 2026 14:00:08 GMT"
-      },
-      {
-        "title": "Germany Gives Vast New Powers to Intelligence Agencies",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYXoyaEYxYlU4VE5abEJwdDZSVGtSakx1RkNON0lYOV9qeENfN0x0VzE5Mm1zbHR3ODJKSmVKd0RabUZ1SFV3dGdvdk9iTEk1Z0tuejU2dm1la1RkamJQSm4zRU5ZZjYzYTNLa01mUHFZOHVsaGNpeG53NE53em5DX2NhREtzcHFt?oc=5",
-        "source": "The New York Times",
+        "title": "Death toll at explosion-hit coal mine in eastern India rises to 42",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUkZHaVZjY01pUS1Wbi13aHJ4aGRzM3FHR1VEMkY3UnJ6YTc5X0VidkZacENzZ3dDaVZ5ZU9FMUNpdUhwZTFCNzlLMTZDUlRPTW0ySU5ZemRpS0NCV3N4S08tMnF3LUhINEQ3V2V4NmNVV3ZyVW5HMWJmcHB0SXNzQVRvSUlWSWNDdVd3SnN0MmtmcTg1NHEtWWVWd2RwSEtidDRqVGRn?oc=5",
+        "source": "AP News",
         "sourceUrl": "https://news.google.com/topics/CAAqKggKIiRDQkFTRlFvSUwyMHZNRGx1YlY4U0JXVnVMVlZUR2dKVlV5Z0FQAQ?hl=en-US&gl=US&ceid=US:en",
-        "summary": "Germany Gives Vast New Powers to Intelligence Agencies The New York TimesSee more headlines & perspectives on Google News",
-        "pubDate": "Fri, 18 Dec 2026 13:58:02 GMT"
+        "summary": "Death toll at explosion-hit coal mine in eastern India rises to 42 AP News India coal mine rescue resumes despite deadly gases, death toll hits 42 Reuters Dangerous Gases Impede Sc…",
+        "pubDate": "Fri, 18 Dec 2026 18:12:00 GMT"
       },
       {
-        "title": "Baby’s death in Gaza highlights Israel’s restrictions on essential supplies",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/babys-death-in-gaza-highlights-israels-restrictions-on-essential-supplies?traffic_source=rss",
-        "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-        "sourceUrl": "https://www.aljazeera.com",
-        "summary": "One-month-old Rajaa Abu Hatab is the third Palestinian child to die from extreme cold in Gaza this winter.",
-        "pubDate": "Fri, 18 Dec 2026 13:54:52 +0000"
+        "title": "A quake recording magnitude 7.2 shakes eastern Hokkaido, Japan’s weather agency says",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZUJLRUJBMGhwZjBOWmFLZTQ5dWt6aUs1alRLMWprcmw1ekJjd2pEMGZaYkZvUkNVRG5XVTE3VnZPRV8tUWRCY2pndmpoY2ZUMkVod0g2dUFycHAxYzdyNlNHSi1lMU1mWXVTYWRGcks1OHEwZ2ctbTJlNG42OWlEZUZMTTBvU2RzZTdweElrdm5GUQ?oc=5",
+        "source": "AP News",
+        "sourceUrl": "https://news.google.com/topics/CAAqKggKIiRDQkFTRlFvSUwyMHZNRGx1YlY4U0JXVnVMVlZUR2dKVlV5Z0FQAQ?hl=en-US&gl=US&ceid=US:en",
+        "summary": "A quake recording magnitude 7.2 shakes eastern Hokkaido, Japan’s weather agency says AP News Major magnitude 7.1 earthquake strikes off coast of northern Japan, along the Pacific R…",
+        "pubDate": "Fri, 18 Dec 2026 18:10:00 GMT"
       },
       {
         "title": "From a QR code to a counter-film: the backlash against NAZA",
@@ -136,55 +128,31 @@
         "source": "The Guardian",
         "sourceUrl": "https://news.google.com/topics/CAAqKggKIiRDQkFTRlFvSUwyMHZNRGx1YlY4U0JXVnVMVlZUR2dKVlV5Z0FQAQ?hl=en-US&gl=US&ceid=US:en",
         "summary": "From a QR code to a counter-film: the backlash against NAZA The Guardian Documentary 'NAZA' examines the civilian casualties of Israel's war in Gaza PBS Watching ‘Naza’ and facing…",
-        "pubDate": "Fri, 18 Dec 2026 13:46:00 GMT"
+        "pubDate": "Fri, 18 Dec 2026 18:09:00 GMT"
       },
       {
-        "title": "Israel strike on peacekeepers in Syria: What the investigation shows so far",
-        "link": "https://www.aljazeera.com/news/2026/12/18/israel-strike-on-peacekeepers-in-syria-what-the-investigation-shows-so-far?traffic_source=rss",
-        "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-        "sourceUrl": "https://www.aljazeera.com",
-        "summary": "Syria has pushed back on claims that the strike was a 'mistake', pointing to hundreds of recent Israeli incursions.",
-        "pubDate": "Fri, 18 Dec 2026 13:45:57 +0000"
+        "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KN0lsU1otN003TG1wR2dhQVMwb3Z3c1A4LXdrZFN3Qi1RRkNyNHRfMmlCTEJPVVliTWtybjYycU41dnpqRDlGMWVTS3RHTjZ1dDB1NVdrNm1rdTg?oc=5",
+        "source": "BBC",
+        "sourceUrl": "https://news.google.com/topics/CAAqKggKIiRDQkFTRlFvSUwyMHZNRGx1YlY4U0JXVnVMVlZUR2dKVlV5Z0FQAQ?hl=en-US&gl=US&ceid=US:en",
+        "summary": "Black man stopped by police nearly a dozen times wins landmark Canada court case BBC Random police stops in Quebec unjustifiably violate Black drivers’ rights, Supreme Court rules…",
+        "pubDate": "Fri, 18 Dec 2026 18:08:12 GMT"
       },
       {
-        "title": "Why Iran is demanding compensation from five Arab countries over Iran war",
-        "link": "https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war?traffic_source=rss",
-        "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-        "sourceUrl": "https://www.aljazeera.com",
-        "summary": "Tehran has also warned it will act against any country supporting the US naval blockade of its ports.",
-        "pubDate": "Fri, 18 Dec 2026 13:38:16 +0000"
-      },
-      {
-        "title": "Cornwall pub that inspired Daphne du Maurier novel at threat of closure after customer complaint",
-        "link": "https://www.theguardian.com/uk-news/2026/dec/18/cornwall-pub-jamaica-inn-daphne-du-maurier-closure-threat-customer-complaint",
-        "source": "Kevin Rawlinson and agency",
+        "title": "UK politics: ‘I sent 10-year plan to the king in advance,’ says Burnham – as it happened",
+        "link": "https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates",
+        "source": "Frances Mao (now) and  Taz Ali(earlier)",
         "sourceUrl": "https://www.theguardian.com/world",
-        "summary": "The Jamaica Inn on Bodmin Moor, which gave its name to 1936 novel, to face hearing after accusation it contravened its licence A historic Bodmin Moor pub that inspired a Daphne du…",
-        "pubDate": "Fri, 18 Dec 2026 13:35:55 GMT"
+        "summary": "The prime minister wants to replace the House of Lords with an indirectly elected senate of nations as part of his 10-year plan Zack Polanksi said the king made a “huge mistake” in…",
+        "pubDate": "Fri, 18 Dec 2026 17:56:38 GMT"
       },
       {
-        "title": "Israeli forces fire stun grenades at Al Jazeera crew",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/israeli-forces-fire-stun-grenades-at-al-jazeera-crew?traffic_source=rss",
-        "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-        "sourceUrl": "https://www.aljazeera.com",
-        "summary": "Israeli forces fire stun grenades at Al Jazeera crew",
-        "pubDate": "Fri, 18 Dec 2026 13:27:16 +0000"
-      },
-      {
-        "title": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
-        "link": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
-        "source": "Dan Sabbagh Defence and security editor",
-        "sourceUrl": "https://www.theguardian.com/world",
-        "summary": "Train traffic temporarily halted on remaining span of bridge after parallel roadway was brought down last month Ukrainian drones have attacked the Kerch rail bridge linking the ann…",
-        "pubDate": "Fri, 18 Dec 2026 13:22:23 GMT"
-      },
-      {
-        "title": "A quake recording magnitude 7.2 shakes eastern Hokkaido, Japan’s weather agency says",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZUJLRUJBMGhwZjBOWmFLZTQ5dWt6aUs1alRLMWprcmw1ekJjd2pEMGZaYkZvUkNVRG5XVTE3VnZPRV8tUWRCY2pndmpoY2ZUMkVod0g2dUFycHAxYzdyNlNHSi1lMU1mWXVTYWRGcks1OHEwZ2ctbTJlNG42OWlEZUZMTTBvU2RzZTdweElrdm5GUQ?oc=5",
+        "title": "UN approves conditions for the drawdown of the nearly 50-year peacekeeping force in Lebanon",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcC1SSDh3dGE3Nm1uTldwejA5eTYteGJUR01rdjJYX19kTTlQbTV5VXNCd3JVbmUwbUthTDZyX3NWYUtZT215RkRlWHFqU0h1RXpjVmdfSWdNdVR2bFZ1V2sxT29mdmp6ako4MnA5VjVQMk9aVFVjakJsNlNwMnFMTnc4cDc4UHpubmNOWlJLakk3UWlWMkltTi0xeklWLWREYkd0WFUwVkNCQ18zemllOG1lOUF2b1Z6OU92Tw?oc=5",
         "source": "AP News",
         "sourceUrl": "https://news.google.com/topics/CAAqKggKIiRDQkFTRlFvSUwyMHZNRGx1YlY4U0JXVnVMVlZUR2dKVlV5Z0FQAQ?hl=en-US&gl=US&ceid=US:en",
-        "summary": "A quake recording magnitude 7.2 shakes eastern Hokkaido, Japan’s weather agency says AP News Major magnitude 7.1 earthquake strikes off coast of northern Japan, along the Pacific R…",
-        "pubDate": "Fri, 18 Dec 2026 13:11:00 GMT"
+        "summary": "UN approves conditions for the drawdown of the nearly 50-year peacekeeping force in Lebanon AP News UN peacekeepers to stay longer than year-end in Lebanon in compromise BBC UN app…",
+        "pubDate": "Fri, 18 Dec 2026 17:53:00 GMT"
       },
       {
         "title": "Palestinian woman with terminal cancer held by Israel for two months for carrying headphones",
@@ -192,113 +160,145 @@
         "source": "Lorenzo Tondo",
         "sourceUrl": "https://www.theguardian.com/world",
         "summary": "Amal Rifi, a 60-year-old mother of 12, was detained crossing into Gaza from Egypt to spend her last days with family A 60-year-old Palestinian woman with terminal cancer has been h…",
-        "pubDate": "Fri, 18 Dec 2026 13:06:17 GMT"
+        "pubDate": "Fri, 18 Dec 2026 17:51:44 GMT"
       },
       {
-        "title": "Letter to Giorgia Meloni about poor state of Roman road in Spain goes viral",
-        "link": "https://www.theguardian.com/world/2026/dec/18/letter-giorgia-meloni-roman-road-spain-goes-viral",
-        "source": "Sam Jones in Madrid",
+        "title": "Andy Burnham stands his ground over plan to abolish Lords despite Charles’s intervention",
+        "link": "https://www.theguardian.com/politics/2026/dec/18/andy-burnham-plan-to-abolish-lords-charles-intervention",
+        "source": "Peter Walker, Caroline Davies, Aletha Adu and Alexandra Topping",
         "sourceUrl": "https://www.theguardian.com/world",
-        "summary": "Fed up with state of highway in Extremadura, man sends tongue-in-cheek message to Italian PM asking her to fix it What have the Romans ever done for the south-western Spanish regio…",
-        "pubDate": "Fri, 18 Dec 2026 12:57:51 GMT"
+        "summary": "Prime minister says Britain cannot become a ‘museum state’ after Buckingham Palace expresses concern about his proposals The UK cannot become “a museum state”, Andy Burnham has sai…",
+        "pubDate": "Fri, 18 Dec 2026 17:47:02 GMT"
+      },
+      {
+        "title": "Ukraine is given a choice between surrender and death",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVHQtVlB5bVVOSlJKaVBUWXRGdWxXTkFZZUdRNnJmY3JEUVRTZWpNRjEzakw2RkxwSW55dGVhQkp3MFZlOUxKQWJ6d3k0NmlvU2hmRnlrRGRTZkN4Q0hTXzVQSE41RnA0Q1laelVfQUI3am1MTUJNRzhUdUdueE5PV3gydUhpVEY0LVE?oc=5",
+        "source": "The Kyiv Independent",
+        "sourceUrl": "https://news.google.com/topics/CAAqKggKIiRDQkFTRlFvSUwyMHZNRGx1YlY4U0JXVnVMVlZUR2dKVlV5Z0FQAQ?hl=en-US&gl=US&ceid=US:en",
+        "summary": "Ukraine is given a choice between surrender and death The Kyiv Independent Putin Joined the G20 by Video. Then His Phantom Haunted the Summit. The New York Times At Trump’s G-20, P…",
+        "pubDate": "Fri, 18 Dec 2026 17:40:01 GMT"
+      },
+      {
+        "title": "Jerusalem Daily: Gaza baby dies from extreme cold",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/jerusalem-daily-gaza-baby-dies-from-extreme-cold?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+        "sourceUrl": "https://www.aljazeera.com",
+        "summary": "A 33-day-old Palestinian baby dies from extreme cold in Gaza.",
+        "pubDate": "Fri, 18 Dec 2026 17:38:45 +0000"
+      },
+      {
+        "title": "Eight nations call for end to attacks on commercial shipping after talks in Berlin",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd0tkWDgwcWFjV29qMDIyclZCM0RhQWt4MEZuV2lRZGxrOUp5YmlwYndPVWswaV9lUGl3Njc2U3NCTUZENTVvdXdad1FkQzYtZ1BITWhuLUZHd01FOWx6VFZTQ1BxYjkxSVlQazA4VERORExLNE01T0t6M0NhSnVCcUtVQ0I4a1BVYW5KS2tZSFNRWElreGhKRnoyeU1tV21RTjlhWDRR?oc=5",
+        "source": "Reuters",
+        "sourceUrl": "https://news.google.com/topics/CAAqKggKIiRDQkFTRlFvSUwyMHZNRGx1YlY4U0JXVnVMVlZUR2dKVlV5Z0FQAQ?hl=en-US&gl=US&ceid=US:en",
+        "summary": "Eight nations call for end to attacks on commercial shipping after talks in Berlin Reuters Miliband warns US against renewing hostilities against Iran The Guardian R4 bloc, Europea…",
+        "pubDate": "Fri, 18 Dec 2026 17:33:43 GMT"
+      },
+      {
+        "title": "Victoria Spartz tells fellow Republicans she might challenge Todd Young",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOd1dTVnJlcVJVWGJJX212TE1OR25kd1BQaGU1SUppNWlsNWktZ3VOUTU0ek5mUUkzcmZWWkFCWFhOTGVrdVJpdldkQ2FCY3dvWnZ4Uy04R012a1kyV3V0aDF4amNPZ2V6d09tQkFmcG1OYnlNTGhZQVpkMkN2c1pkdUFtV1llWm5vaDFZUkxVdWtsOUpWaFBjUDJKVldoR00?oc=5",
+        "source": "Politico",
+        "sourceUrl": "https://news.google.com/topics/CAAqKggKIiRDQkFTRlFvSUwyMHZNRGx1YlY4U0JXVnVMVlZUR2dKVlV5Z0FQAQ?hl=en-US&gl=US&ceid=US:en",
+        "summary": "Victoria Spartz tells fellow Republicans she might challenge Todd Young Politico",
+        "pubDate": "Fri, 18 Dec 2026 17:29:03 GMT"
       }
     ],
     "🇺🇸 United States": [
       {
-        "title": "College Football Playoff expansion’s hidden cost: A city scrambling to fill a $25 million void",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRnBKMk5mTm9KN21Sc1U1U1A5NjQxdVVLS2Y1Q1JYUDN1RTZtdXRDdXl3TWl1Z29wQWxWQWJGcGNjYWlSUFJUS213QW5BTkJ2TjBpOU9RejlfSURUM2dqeXUtZGdFWUZ0MGtuU2pyREZreDUzM2ExLXhqOFhsOXdfRlVYLVNQUQ?oc=5",
+        "title": "Golf course architect Tom Fazio no longer involved in Trump's plan to overhaul historic D.C. course",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOY2lsQTh0dm1udk8tbTluS3FZX0FlSHlCRGs2YU5lWFE4ZXM2MWtsYWlQRzRTTVVrVFRVU1MydzBocldXQnp2Z09DdEY4WHFuYWM0dFY4Ujlmc01yaklnZ1VmN2pVaTJkelBOYnh3X0xEQmtfMm1ObGdaQ1ZCS0tuazhvdGVyd2YyLTlrc2dPRlBjQUNU?oc=5",
+        "source": "CBS News",
+        "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
+        "summary": "Golf course architect Tom Fazio no longer involved in Trump's plan to overhaul historic D.C. course CBS News",
+        "pubDate": "Fri, 18 Dec 2026 18:55:00 GMT"
+      },
+      {
+        "title": "German States Vote to Explore a Ban on the Far-Right AfD Party",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwVldCMzB0NnhTWGlqYVFVcEg3bXZEQVhrdnV0R3ZXS3RIZVFqRzNmZTdvcnNHLUc0VVFkbGZKNFJaVFB5RTFteXZxbXk4UmRobFQ0X2g1ZHExVmJUeUNjMFIxTW9KVFJkWTVOUzc0UHBYVDdDM0pjQTIxTkxEcTQ?oc=5",
+        "source": "The New York Times",
+        "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
+        "summary": "German States Vote to Explore a Ban on the Far-Right AfD Party The New York Times",
+        "pubDate": "Fri, 18 Dec 2026 18:16:29 GMT"
+      },
+      {
+        "title": "Judge strikes down Trump policy to hold ICE detainees in Guantanamo",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZFNoSGJYOW9aZWg3dzFmMWhzNzFxWWNtMWt5cHA5U0U3NHpCMTc3SnRzZHNHcnZXUHg1bXpOYlNFcUtncHVud1JSdFVsZDczMGs3c3BNNGpHWE8zbFVTTWpqNFJMVGtueDRNeGt3dENwWUthWWROTGZmUTRNQTlKeUNvN1FjaEctcGxZV1ZFWGEyYWlLbjF2Uw?oc=5",
         "source": "CNN",
         "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
-        "summary": "College Football Playoff expansion’s hidden cost: A city scrambling to fill a $25 million void CNN",
-        "pubDate": "Fri, 18 Dec 2026 14:00:38 GMT"
+        "summary": "Judge strikes down Trump policy to hold ICE detainees in Guantanamo CNN",
+        "pubDate": "Fri, 18 Dec 2026 18:16:08 GMT"
       },
       {
-        "title": "Which NHL players are the best puck battlers, and how do they thrive in the trenches? - The Athletic",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZGhrYXc1Q2JBZkhJeVJiUm93N3lpYWhGakR3ZVphTmdJYUtpT0hIVHlFdElKZXFwTWpFaUtJZ0E2bHFyTk5hcHQxbGN1cUZVRERnb1FCV0VaNGlTaTZFREdwRTNVdmFzZ0NVdWxTTFN5Sl83Zk1Dc3dpdDFXaU44bHdZZ0xJaU5femFMYnZYMWVwZDhw?oc=5",
+        "title": "Giant Insurer UnitedHealthcare Remains a Target of Consumer Outrage",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRVNfY2RwSUlQOFhZTHFORjlDMTg0Q1pqX3o4UzdZdHBlc1BvUDRrRFZKWlozdzdHZ3dnZWZoV0dXdHhBUFdOMUNqWENmWXlxaEx0a3FQQm45WVNnMTV1Rjk0OXl4ZHhZTTRaaVpVZERCRTlYVjNodFZwdjJqQkxmWDdJWXMyUVdnWU5scUhickR4dw?oc=5",
         "source": "The New York Times",
         "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
-        "summary": "Which NHL players are the best puck battlers, and how do they thrive in the trenches? - The Athletic The New York Times",
-        "pubDate": "Fri, 18 Dec 2026 13:54:52 GMT"
+        "summary": "Giant Insurer UnitedHealthcare Remains a Target of Consumer Outrage The New York Times",
+        "pubDate": "Fri, 18 Dec 2026 17:52:24 GMT"
       },
       {
-        "title": "Next week’s waiver wire: Ted Hurst and more players to add before the Week 16 rush",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMXY2Z3QtTmdDZERfOGpzRFZKVnNxNExERGpUdjBHaTVwbVRSMXVUN0xOejl4b1FKb2FzbklIeUxJSEpwSjE1dFZWYkhtWVd6UDVacDFFM01QdlpMZjRNWm5XajdkdjQzTHBKdjVXN2l3VHBPeFNqNTBST3NYTm84bktSSkd3aHNSNUdWWjVqdGNSeXp4X0FqV1QtTk9uWkc5?oc=5",
-        "source": "The New York Times",
-        "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
-        "summary": "Next week’s waiver wire: Ted Hurst and more players to add before the Week 16 rush The New York Times",
-        "pubDate": "Fri, 18 Dec 2026 13:37:58 GMT"
-      },
-      {
-        "title": "Serena Williams says she regrets telling Venus about pregnancy at 2017 Australian Open",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbGp6cmdVNHNCX0RuOHI4RWhGWWhLUWF0enNZQ0dIOFhRRnF3MEo3am8wcktJU3FHNFlKTkJVVXRuQnE0Rm1VSGxyMEE0cE9LOExSODlNV3Y0NHlkWUVLR29XTE45M2pzbmhCMEs1RnRBemduMnM3V1ZCV2ViRDJvV1NrdUYwVXN6djM1UDZUMk5rTzZOMWxJY3hRWWZqaHMzMGxnaUkyblAtNFB0Vk5JUzJB?oc=5",
-        "source": "The New York Times",
-        "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
-        "summary": "Serena Williams says she regrets telling Venus about pregnancy at 2017 Australian Open The New York Times",
-        "pubDate": "Fri, 18 Dec 2026 12:32:28 GMT"
-      },
-      {
-        "title": "Ferrari’s post-season shakeup continues as senior engineer Matteo Togninalli departs - The Athletic",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVVRCWXFyRFg0SDBoakpVSUJ2YXdGOHFTLUYzNzQ0bXdmaFlXWVRlanlUZGhNMWVudVpDcExlcFIxUlpfUmo1R3ZLWm5PRXhiTE5uLUE5dHlVTGxYTDVaUVZlOXhRRFAzRzVDRWZ4NjJTMUpEV3d1cl9mOWVPdFVmMnBYNGw4WjNw?oc=5",
-        "source": "The New York Times",
-        "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
-        "summary": "Ferrari’s post-season shakeup continues as senior engineer Matteo Togninalli departs - The Athletic The New York Times",
-        "pubDate": "Fri, 18 Dec 2026 11:54:35 GMT"
-      },
-      {
-        "title": "Why is US cannabis flooding illegally into Europe?",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNlYwOXV4S1B2Yl8zWHhrMHZOYThYUnFwQktXSHB2U2Z2R0FzRmZZVkJuRXlMTXE5SnAwUk5MNXFISmZFS1lTWnpwbktqaVZ2V0lqWjd5Z0dWbEpoVmF1cUE2YXdveGVuYU9GQzNNYTNObDlmeG5UVk5FMEZCUXRLZ1lqRFhGZTNOY1ZjWUozWVdCdw?oc=5",
+        "title": "Who are the key figures implicated in the Nvidia scandal?",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTXdtVlZJTG1GdHNyQXcyN2UzcW9qb2QzZFV0X3kxb2dleTI1TmU3bUFSa0g3QXdETUZ3OUp0ZVVJbWp1Z3RndjhSTGwtTUdiNUw1VkdKMzNNdUxWelM2aFFleEZPbTlRbEl5WmNUaTFia2VLOTM2VC10VWExM29pSw?oc=5",
         "source": "CNN",
         "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
-        "summary": "Why is US cannabis flooding illegally into Europe? CNN",
-        "pubDate": "Fri, 18 Dec 2026 11:37:00 GMT"
+        "summary": "Who are the key figures implicated in the Nvidia scandal? CNN",
+        "pubDate": "Fri, 18 Dec 2026 17:00:20 GMT"
       },
       {
-        "title": "Trump’s Gaza team employed a new talking point in the Oval Office: Hillary Clinton",
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZUMzNTZ4V1dKRFVDN2d1MWl4alNYRjFDOG9IVEUtWDVoZ3JhSDRBbHNIanVwb202RmhhaG5NTmxIUFZrVnl6M0M1WjFvdXhEWDVBMWRhT3A3VGd0MTUtdlcxc0JQOEd4bTVVcEVTWWVXTFhMZTA1NW16bEZhdV9ZTnlMdmdwV2NjMFBr?oc=5",
+        "title": "Trump keeps making the Epstein files personal — and making it worse",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA0WkNycktUX0lCekpfQUxpRGFZaDh5NXdsS2tlYUR2VENIWlI0X29ka1FZV2VSbHZuS2E1RUxwZlNmQ0dOeHFHRF9YcXpSWGNrMmlrSE14QWNfODdBS1U3dDU0UURoSmVJNWZCbFd0WjlLdw?oc=5",
         "source": "CNN",
         "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
-        "summary": "Trump’s Gaza team employed a new talking point in the Oval Office: Hillary Clinton CNN",
-        "pubDate": "Fri, 18 Dec 2026 11:00:21 GMT"
+        "summary": "Trump keeps making the Epstein files personal — and making it worse CNN",
+        "pubDate": "Fri, 18 Dec 2026 16:55:44 GMT"
       },
       {
-        "title": "Why was a second Epstein law needed, and what’s inside?",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSkhUeEtaLXhWaG1wR3BDXzhPaDltU0w0d2FtVm5XRmVWVFNBRUdFVzA2cmdCMmgyWUktQTdzQ0xCQUc4NUhPSjNUUzM2d0RxVE9GRWxsSGJCc185VjR2NE40cUptLW10RHBzck5xZm9WYzQ4LTBKSnRNM0t1M1BsSDBR?oc=5",
+        "title": "Tennis player banned for 18 years for fixing three matches, attempting to corrupt others",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWmZYWTlmNnVfU1ZwVDB2bDdTdk9PRVdaZktVTE9hUlB0VTBkM0hjRGJtZUI4ak1FcFljNGRHVUtBZHJ0ZXhZeTFYNVNuWUFobllUdTdDZ1pseF8tbDlYdXU0TFljN3doeUk2T3AtTGpyMEtoQ1locE9ETUdTVmZ4eHNWNW9RWHNYTXBrN1F3d0h6UFli?oc=5",
+        "source": "The New York Times",
+        "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
+        "summary": "Tennis player banned for 18 years for fixing three matches, attempting to corrupt others The New York Times",
+        "pubDate": "Fri, 18 Dec 2026 16:49:11 GMT"
+      },
+      {
+        "title": "Mamdani Offered Free Tattoos. New Yorkers Took Him Up On It.",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MamduUE9nV3Q0Q0E4LVpINVNwSGthNHhaTDJ3dmJTTTY0U2hGc0prOHdPRTNNa2cyYld4V01nQlRFQmppWGV1aEZieGVXY08wV2dCUVh6WTFORkE1ZWpDTVpqMVlTbXJSWXRrSjFwUEpkdU5SbWJKdXhCWDN0WTQ?oc=5",
+        "source": "The New York Times",
+        "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
+        "summary": "Mamdani Offered Free Tattoos. New Yorkers Took Him Up On It. The New York Times",
+        "pubDate": "Fri, 18 Dec 2026 16:38:00 GMT"
+      },
+      {
+        "title": "Fed Vote on Bank Rules Shows Trump’s Influence",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZG56QnRUR25yUFM5Vmc4WmRmS2ZGWXkzZzY0bUVSOGhGeWtfT0ZjLVdoVVRpT0NGOGFzYldaN0FLRHlHQzBlanNuODJvc2xOR2NMRmZvaEU4alJxZW5oS2ExN21hZ3A1d1RWX1FzcFlxbDVEeUUzVmhnbnFNVGpmTF9oVDhVZw?oc=5",
+        "source": "The New York Times",
+        "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
+        "summary": "Fed Vote on Bank Rules Shows Trump’s Influence The New York Times",
+        "pubDate": "Fri, 18 Dec 2026 16:35:25 GMT"
+      },
+      {
+        "title": "House Ethics Committee refers GOP Rep. Cory Mills to DOJ over unexplained $450,000 in cash",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUXpfVXlDbkpVMmpzZ1pUajFzNnlYeGtDVThibnNEdlR4SHBGSl9vOV9hdGpfcEt5dHk5aG81RHNTTUtYQnhuZF9uM2Iya3pYZkhOMTJCVzVQSGlIWE1LZVhyT3VnY091eVRhS254QkJzeU91dHEwb3lQLVV6aHdxckhpWGV1NlBlZFdxUGIwODlRZWxUanhHbjVaallwLUo0NXNqbWpTVTg?oc=5",
+        "source": "CBS News",
+        "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
+        "summary": "House Ethics Committee refers GOP Rep. Cory Mills to DOJ over unexplained $450,000 in cash CBS News",
+        "pubDate": "Fri, 18 Dec 2026 16:07:00 GMT"
+      },
+      {
+        "title": "Congress passes first farm bill in 8 years with major impacts to SNAP, pesticides and more",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Xclllb3pfRWRlY0xKb01zRjVURlRNZ3RhczI4dFRCZ09kd0Z3QnR2eDFIbmVfYnp0MU9lb1UtT2tXaE14T0NvN3NKZENFTzNWZGlVcGJDV05fWTRYS1ZDWnQ3QWgzZmRUUHU0?oc=5",
         "source": "CNN",
         "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
-        "summary": "Why was a second Epstein law needed, and what’s inside? CNN",
-        "pubDate": "Fri, 18 Dec 2026 11:00:20 GMT"
+        "summary": "Congress passes first farm bill in 8 years with major impacts to SNAP, pesticides and more CNN",
+        "pubDate": "Fri, 18 Dec 2026 15:50:04 GMT"
       },
       {
-        "title": "Tim Stützle is the toast of Germany, Ottawa and the NHL: ‘He can really do it all’",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMmtaWFNfajliNEFnTFdUdDI4REY5NnZYVDZDRldNQmlpZ0Jadjh0N0ZYVFZuM3JqeFNycVBEbkNKc21IRDlaZjEweVE1elYwUkpsMEVick53UXBlQmVoc3ZuaktiaFhoaWExRmdfNVpmbTMtLUFRNHBSNUt4SXpZdWtqSldDMS1kWXdGWWNB?oc=5",
-        "source": "The New York Times",
+        "title": "Senate passes first new farm bill since 2018, sending it to Trump",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA1cVN3YUR6X3JXQ0l4bFlnUlJwaUd1Y0ExYV83NlVyQ0hibWZMV0lqMUthV1c3aWdacVJLTXpITkRMQ0JJZ2hMRzRwWWNlSDY5QklHMENabW96QzNiY1dCbExyTDBkUFlu?oc=5",
+        "source": "CBS News",
         "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
-        "summary": "Tim Stützle is the toast of Germany, Ottawa and the NHL: ‘He can really do it all’ The New York Times",
-        "pubDate": "Fri, 18 Dec 2026 10:44:11 GMT"
-      },
-      {
-        "title": "Why the Great Lakes Could See Less Snow This Winter",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQ04yNmlVSlFwZF9LbDFiNkZRbHJmQnU0RlJWNC1Pa01TX01oUkVMM09VVms0OEljRlo4Y0Nkd1BsVDVMbEU5V29QclJkMS1KT3BLdy0zSUFmcllqODlIelpyQWVzTENLdlZuOHdfTFc2d1Z4bmRUajRMRlR1b256bU9UVWpBUQ?oc=5",
-        "source": "The New York Times",
-        "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
-        "summary": "Why the Great Lakes Could See Less Snow This Winter The New York Times",
-        "pubDate": "Fri, 18 Dec 2026 10:15:07 GMT"
-      },
-      {
-        "title": "Takeaways From The Times’s Investigation of Colossal Biosciences",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRjl0OEJFTDloZ1dyYWl0bTkya2xLZG5YVVV6R0VVMzFKS1h6dkRRMG1UdzIxbkVUVExnVDdqa21qZFlaNzU1OFlXODVqWkF6SmR6VUItZ2NUQ055eTdGZWdQS3hPVG9uVjJESXpxZl9oYV9aLXhVdXFSOGlMTkFrYU9ZNDl4aVlIcjZVdWo5NlZ0WU1RYnhF?oc=5",
-        "source": "The New York Times",
-        "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
-        "summary": "Takeaways From The Times’s Investigation of Colossal Biosciences The New York Times",
-        "pubDate": "Fri, 18 Dec 2026 10:03:12 GMT"
-      },
-      {
-        "title": "Denis Villeneuve Narrates a Scene From ‘Dune: Part Three’",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMEEyazlfT2RXS0RyZ0ZiZjRNZkw3R29kUWFiMFQzQ2VXVDdkSEVNRVVmZHNjRFNMTGpyZ3ZsM2h5eUlKdGk0Q19ZeFZ6SnIxX3ZFWGczOXFQUmQxeGZwTGtfUUlVejJXT0lRYVhHT3VYQzk3Zmd1bEhXTHY0QkFKTGhnRHo1cVh2dl9NMg?oc=5",
-        "source": "The New York Times",
-        "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
-        "summary": "Denis Villeneuve Narrates a Scene From ‘Dune: Part Three’ The New York Times",
-        "pubDate": "Fri, 18 Dec 2026 10:02:16 GMT"
+        "summary": "Senate passes first new farm bill since 2018, sending it to Trump CBS News",
+        "pubDate": "Fri, 18 Dec 2026 15:46:58 GMT"
       },
       {
         "title": "Five Stunning Prices Approved by Medical Arbitrators",
@@ -306,193 +306,233 @@
         "source": "The New York Times",
         "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
         "summary": "Five Stunning Prices Approved by Medical Arbitrators The New York Times",
-        "pubDate": "Fri, 18 Dec 2026 10:02:12 GMT"
+        "pubDate": "Fri, 18 Dec 2026 15:38:30 GMT"
       },
       {
-        "title": "Book Review: ‘Night on the Galactic Railroad,’ by Kenji Miyazawa, illustrated by Osamu Tsukasa",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSnpmSncySmozZnc4YTFCZEZYYm1nWW9uWTl3MDlSSHZOYW9WUVQ4dl9EbU5PYkRwc2ttcXpFZW1CeElHQ3ZhdXhua3NwSEQ4Q2RBamNaelJpekR1ZEtfYTI1c0ZqaHJ0ZHZJVHBHblA5bk5CUzBSSXZDcjlKeUktb0R2V3d2R1JPWVN6YXdJSTRvWEdsOUE3NUhEZWZVYjhYTzdxSnV5OVE4WXdIRmNueFJ3?oc=5",
-        "source": "The New York Times",
-        "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
-        "summary": "Book Review: ‘Night on the Galactic Railroad,’ by Kenji Miyazawa, illustrated by Osamu Tsukasa The New York Times",
-        "pubDate": "Fri, 18 Dec 2026 10:01:51 GMT"
-      },
-      {
-        "title": "The Senate’s grueling Lutnick hearing missed a crucial truth about the AI market",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE01NnZsTnZpaGkzdF92WnJlRngwMEw3MG9tM3NvbUEyb3FvS3RqV3RmdzVPOVFZcHRYZ29pUVBBRG9USDBmOUZkb3VaVGpia3Z4dXhnMG15RzQzZHpNMmJGc2xoNldBa2NQTGhYX2FYcmQ4R1ZGTFNVcXlzMA?oc=5",
-        "source": "CNN",
-        "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
-        "summary": "The Senate’s grueling Lutnick hearing missed a crucial truth about the AI market CNN",
-        "pubDate": "Fri, 18 Dec 2026 10:00:20 GMT"
-      },
-      {
-        "title": "A Genetics Firm Said It Recreated Extinct Dire Wolves. Here’s What Really Happened.",
+        "title": "Colossal Biosciences Said It Recreated Extinct Dire Wolves. Here’s What Really Happened.",
         "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ3pLbi1uLUNmdzN3cFB4amNLQ2FoNmlhSmsteE4wZU5QODduXzBlN3k1b1FVMUk0Y2dXNS1NMHFqSjluWnd2YWFNcm9RUmtwc3QyNkNMQUMtLTJDVDA0eldXZ0tsbG9FNk1TcHE2RW9KRDhseEFkeXd4LUctZDBFUjlEVHVqMTZDeUloWHRTcG91N0dCSGc?oc=5",
         "source": "The New York Times",
         "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
-        "summary": "A Genetics Firm Said It Recreated Extinct Dire Wolves. Here’s What Really Happened. The New York Times",
-        "pubDate": "Fri, 18 Dec 2026 10:00:16 GMT"
+        "summary": "Colossal Biosciences Said It Recreated Extinct Dire Wolves. Here’s What Really Happened. The New York Times",
+        "pubDate": "Fri, 18 Dec 2026 15:35:20 GMT"
       },
       {
-        "title": "The best sales to shop this weekend: Apple, Columbia, Shark and more",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcG04cmVQZEI1b3NzaFVpcGVyUUJ3VWpOczA5QVdDc0V3M0RfeWUxazR0R0VRTjVrZWsyOUFjLWFLMUE2X1JnTjk5eldqeUdScXF0eGZZRlBXdjZlT3dKcXFxY19kaks1NXM2ZWRxRTNBdjUtT2dGcmFSd1JraUJ6ajRjU0NfTGM?oc=5",
+        "title": "Former Christian priest who presented sexual abuse as ‘ordained by God’ sentenced for rape in the UK",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaVRUU3llWWs3Q2VvWGFwbGtUeUNPVHlnYjlpczVkaUxxTDU5VVByTXVsWmYxMXdyeTk1NlVYU2lpbUQxYVJXam9TY205aE9ob0FWU3ZTNXU1TUc2cF9MT1F0bUl6RkN1Tjg3SC1HdGpMaFVKY0JlQ0haYUxCT1BTTEItR3hSaXZmYXZWTkp3?oc=5",
         "source": "CNN",
         "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
-        "summary": "The best sales to shop this weekend: Apple, Columbia, Shark and more CNN",
-        "pubDate": "Fri, 18 Dec 2026 10:00:00 GMT"
+        "summary": "Former Christian priest who presented sexual abuse as ‘ordained by God’ sentenced for rape in the UK CNN",
+        "pubDate": "Fri, 18 Dec 2026 15:32:57 GMT"
       },
       {
-        "title": "‘Moonshot’ project aims to build a ‘Refugee City’",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBHa2RhMVhBRm5yT2dtZmpCdnNNUFQwd1RaeHRuMmo0UW1lTDJvMEtOOVpOUXNZY1FwemV6NGVrMGgtYWgwT0EzUXB5alVLaXcwdWlHMmNQYUdUdWc5ZEtQNVlJOEdVZw?oc=5",
-        "source": "CNN",
-        "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
-        "summary": "‘Moonshot’ project aims to build a ‘Refugee City’ CNN",
-        "pubDate": "Fri, 18 Dec 2026 09:41:50 GMT"
-      },
-      {
-        "title": "Did Bessent Lit Slip Trump’s Endgame For Nvidia Stock?",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNN0VlMEI4ZnVZY0xWWkhrZERQQXpueEtrVm1TcS1Uak1VVS1NVXVZZnR3ckdPbzFuWnBGQlAxWWZVdm1Ua3doaTJwTTZzUXF3elMwZ1Y5SUlGMWtKYVI2UFVIQWM3VGZmQXY1SE5SM0NGRDZCMUVIWEM4QVVzUGE0TVpUMXI0SmtoZlF3MmV0OE1QQzNNaXB5NHpYT3hLd2NyN09BU2ZyVmtjZDF4?oc=5",
-        "source": "Forbes",
-        "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
-        "summary": "Did Bessent Lit Slip Trump’s Endgame For Nvidia Stock? Forbes",
-        "pubDate": "Fri, 18 Dec 2026 09:02:30 GMT"
-      },
-      {
-        "title": "Inside Sobrino de Botín: How the world’s oldest restaurant has survived 300 years",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNb2hqekNtLVQ0aEpLeDBWdEY5bUFsR3FpMzF0NEhRaWxGSVZ6amFQRFFrRDJzd1FvZVByUUxUMThTQ0NuaTRhMHNEenlUTU1CY290RDdrWlNpRVhQRG1XM0ZGbUhhTDBiVWpuZFExVERXUFdVUVFITHdkVWExcmdFbUJCaHZkdw?oc=5",
-        "source": "CNN",
-        "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
-        "summary": "Inside Sobrino de Botín: How the world’s oldest restaurant has survived 300 years CNN",
-        "pubDate": "Fri, 18 Dec 2026 09:00:22 GMT"
-      },
-      {
-        "title": "A meteoric rise, a secretive supply chain and months of unanswered questions: What documents reveal about the Nvidia scandal",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQV1gxLVI4cUxfRkR1SVhRdGNJT0tCTjViN3kzdkUydGNmSUx0UWlVUTFpeklWazZqQTNGaEJ6NjBBTkF6RXJ5ZS1XSk9OR2R0N3Z2bXkycjBCaVYwZWwzUlpUaENGYm5CdGlsQ0VmMlh0WGVuQ1VidWQwU3Nabk1RN1R0OFFuVGM?oc=5",
-        "source": "CNN",
-        "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
-        "summary": "A meteoric rise, a secretive supply chain and months of unanswered questions: What documents reveal about the Nvidia scandal CNN",
-        "pubDate": "Fri, 18 Dec 2026 09:00:21 GMT"
-      },
-      {
-        "title": "Why white extremists are hung up on saying ‘Europa’",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRbTNiRDVqczVCSFE0OEFkM2ZfdHBUVkVpUU9iVWdqcjJ0QnllRUJPTmJjOUZsWjNDcHR5cEg4U2h2LXhRSERiRkVTa2N0dUgxNU4waGJkRW0waTBidHdBN1pTRURMSFB3MnpxUXRKeDBxN1ZYX185aDJYMF9pYTA?oc=5",
-        "source": "CNN",
-        "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
-        "summary": "Why white extremists are hung up on saying ‘Europa’ CNN",
-        "pubDate": "Fri, 18 Dec 2026 09:00:21 GMT"
-      },
-      {
-        "title": "Jacky Liang funeral: Loved ones from China to New York honor slain Brooklyn chef",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1kNGZ0SmlySWZ6TFpnaTkyVFRyTTFtc2NDZzMtT2xvbzBVS2hia09fX2l3U2t2VmctMFZnRXllbXR6cjRVZmZVTXk0c1VBeHNUSko4NUNoUjB3dDNwX05JZm1Hb2pFYjFrVVBlR0FoQQ?oc=5",
-        "source": "CNN",
-        "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
-        "summary": "Jacky Liang funeral: Loved ones from China to New York honor slain Brooklyn chef CNN",
-        "pubDate": "Fri, 18 Dec 2026 09:00:20 GMT"
-      },
-      {
-        "title": "The big sporting moments of 2026… in 26 pictures",
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUjdlbW1jbHFFY1JESE05cGgwdkgxcmVHY1gzQjBENGVHaUZnM0FVcnpDZmRJM3pRak40MjhrLUJYcnZUSEFyRzI4LUZnMndhVnFGQTB2cFZVZU1CVXZMMUJYVGFfdzlCQmY5YUh2WTNuV2MxT3Rpd2tkcmtBRGtpQV9taGJ1X3J4clU4?oc=5",
+        "title": "Ahead of Luigi Mangione Sentence, Brian Thompson Family Writes to Court",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOc05ac2ctT1h4SWFsNVZxUk9kV1k4OUE2QXdmTmlOTU05UFFaWUtmNXhUVzEzaUNfT1g1MUNhYzJka3htRnQxY3c2NFh3bGJTY3lNTTZYcHVSTEIxbm9mQ0ZEUk5QVXNISk5QeG1CMkFZRXRuN2gxazBhalhxTlJjRjNoajFHZw?oc=5",
         "source": "The New York Times",
         "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
-        "summary": "The big sporting moments of 2026… in 26 pictures The New York Times",
-        "pubDate": "Fri, 18 Dec 2026 07:58:44 GMT"
+        "summary": "Ahead of Luigi Mangione Sentence, Brian Thompson Family Writes to Court The New York Times",
+        "pubDate": "Fri, 18 Dec 2026 15:30:04 GMT"
       },
       {
-        "title": "Brock Purdy boosts MVP resume as 49ers beat Chargers, maintain NFC’s top seed - The Athletic",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNzZGMEtKeHV4RmFhQVA3dnBUU3VXemxhTkNmNDd4XzFxY040TXBYUnhwWlpsQXdvbW5DU1BMODhINUpQSHRrdFJqLUhFZzVNTXktVHVFTTJCdGZncDBUU3QwMDl5dnVSOXYtb2J2c1ZVekl5QlBBVkw1U1U1cEUwSjh3YWQ3ZjlHbHZLS0RmaFg5UFJuaWFjaE1uNFY5MXN6Vnh3ZFlnQ1k?oc=5",
+        "title": "House ethics panel refers GOP Rep. Cory Mills to Justice Department for criminal investigation",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9vQ2w0UFUtcEJTZlM3Um1tb25aTFVMaTZBdDVJb2NaXzUtZURsREdjYUhISEtxdzZEUEdtYjE4M0hlZTJKN0R5Q1RIUWRSUW1EaVNaanR3TklIc25hNFpFNlNTVXZRQWpVaTZnekQ2VDkwWk50eG54Vg?oc=5",
+        "source": "CNN",
+        "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
+        "summary": "House ethics panel refers GOP Rep. Cory Mills to Justice Department for criminal investigation CNN",
+        "pubDate": "Fri, 18 Dec 2026 15:28:51 GMT"
+      },
+      {
+        "title": "Indiana appeals court overturns Richard Allen’s 130-year sentence in Delphi teen murders",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9Lbk5fYnlzNnhjanp4d1lTYlB6SHZQZUwtWHEwb1JOUTludFFGcm5qdDhVbTNXeXNJb2diNGM2UXlmUG4xY3BFLV82aG9oTXUzYmplWEZ4Z1psOFAyS0lwYnIyUUUtTWxRZnBRcVBhMDd0ckJXYUZ5NDFB?oc=5",
+        "source": "CNN",
+        "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
+        "summary": "Indiana appeals court overturns Richard Allen’s 130-year sentence in Delphi teen murders CNN",
+        "pubDate": "Fri, 18 Dec 2026 15:23:57 GMT"
+      },
+      {
+        "title": "Girl wearing ‘Hope’ t-shirt among 15 killed after dinghy hits rocks near migrant hub Lampedusa",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRzMzcEI2ZTFyYlcxTkd0NXVXYS1KaWdwRjdOUWJkUFVRX01jczhjZnVUeUlTQ2VGUFY3SzZpNDlJXzNIWkUzTlM2XzVraXM0REk0LUhMTG1aUWZPMy1jdjZJQndINmQxNkRWcUhnZzc1bWQwRDNtM3VVR042SDdweg?oc=5",
+        "source": "CNN",
+        "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
+        "summary": "Girl wearing ‘Hope’ t-shirt among 15 killed after dinghy hits rocks near migrant hub Lampedusa CNN",
+        "pubDate": "Fri, 18 Dec 2026 15:23:25 GMT"
+      },
+      {
+        "title": "Anthropic co-founder Daniela Amodei is now the richest self-made woman in America",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZndZMGpITFBwN21PMFgxd0h2NEtjVWZRLXY5Y2RNZmpLNGIydU5FT3F4aFRXcWVBeW9JZHF6U1ZZQ3pXRFcySG5OV2xSeEstcEhpemE3X2NfN2JMRDQ5ZDRnYWloTXhveHRfYkdoMlZaMU1JQnBjTUhZUG43aElQUDBDS0FMNzZFaElUektHUTZldw?oc=5",
+        "source": "CBS News",
+        "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
+        "summary": "Anthropic co-founder Daniela Amodei is now the richest self-made woman in America CBS News",
+        "pubDate": "Fri, 18 Dec 2026 15:15:00 GMT"
+      },
+      {
+        "title": "He Fell in Love With the City Again Through ‘Mr. New York’",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcTZZZGJIVjRUWlFTR1B3a0U5MEJZeDZpYnhGamRuSzhEZm5adnJYUnVrRFR4UmpXRl85cEhSZUEtRV8yY2NYUWdBYU85WjhGRlpSQ2E4Y1FwSzFuYlBKN0JFZVZYSGotby1PNG12RUN1N3A5ajhnVWUwU3k1ZS1pd0NseVlNd0ZRTXc?oc=5",
         "source": "The New York Times",
         "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
-        "summary": "Brock Purdy boosts MVP resume as 49ers beat Chargers, maintain NFC’s top seed - The Athletic The New York Times",
-        "pubDate": "Fri, 18 Dec 2026 07:32:18 GMT"
+        "summary": "He Fell in Love With the City Again Through ‘Mr. New York’ The New York Times",
+        "pubDate": "Fri, 18 Dec 2026 15:10:28 GMT"
+      },
+      {
+        "title": "CNN Postcards: Greetings from England, Greece, France, the US and Australia.",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1fSlBZVlY0TTFOT0I4TlctNU5QQWd2bVBEZ0xkU0dZRkVuQVRUa0ZpNmZmWTN4YkVxUEFRZUVNUEYwdkRpcVBUYjFPV3lkTDRrNTVaOVczNS1PdGtiN1RNTi1wb1hJLTFFSElaRXlrWEx2T3FsVndFV2lDNA?oc=5",
+        "source": "CNN",
+        "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
+        "summary": "CNN Postcards: Greetings from England, Greece, France, the US and Australia. CNN",
+        "pubDate": "Fri, 18 Dec 2026 15:00:21 GMT"
+      },
+      {
+        "title": "UK PM’s plan to scrap the House of Lords faces unusual palace response. What comes next",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcGpGd1ByVnVZOFVCU2xNV0lLNkZpbjdYX3FTc1hsWnE4MW56RU9KeDExTVczQUlSUGFSaF9zMFZyRFZnWXBwT3ZUNXEtYk43Vm84YVhsN0xOTU1iREhyOU9HWkYxLWx5S3J5OTJ3dkxCMkVMMkV1X0pvajZWNVBQZ1B0VE9XQWxiX2xuX3RmeG0wV0lPV1lMLWJyVQ?oc=5",
+        "source": "CNN",
+        "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
+        "summary": "UK PM’s plan to scrap the House of Lords faces unusual palace response. What comes next CNN",
+        "pubDate": "Fri, 18 Dec 2026 14:53:19 GMT"
+      },
+      {
+        "title": "Massive sinkhole opens, building evacuated in Sunset Park, Brooklyn",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPanF0aDN4bllXNWdkeG9taGJSYzIyYnREQ0huZi0zRlFYMHZ5dEw1Mm1VWm9HcDh0UWhCV3lieWNpQ3VPTkt4Wm12SzRMVjNpMGQyS1VobjhoSk9XZ2I4TjVKemdheGJlc2Q4V0Q4THZQYWtEazJjYVhYdlZUTG9vM3IzQXRRNWhvaThwUmYzRUR4U3hEZUJOaEpvRWRsNkVSei1iTzV5cw?oc=5",
+        "source": "CBS News",
+        "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
+        "summary": "Massive sinkhole opens, building evacuated in Sunset Park, Brooklyn CBS News",
+        "pubDate": "Fri, 18 Dec 2026 14:17:00 GMT"
+      },
+      {
+        "title": "College Football Playoff expansion’s hidden cost: A city scrambling to fill a $25 million void",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRnBKMk5mTm9KN21Sc1U1U1A5NjQxdVVLS2Y1Q1JYUDN1RTZtdXRDdXl3TWl1Z29wQWxWQWJGcGNjYWlSUFJUS213QW5BTkJ2TjBpOU9RejlfSURUM2dqeXUtZGdFWUZ0MGtuU2pyREZreDUzM2ExLXhqOFhsOXdfRlVYLVNQUQ?oc=5",
+        "source": "CNN",
+        "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
+        "summary": "College Football Playoff expansion’s hidden cost: A city scrambling to fill a $25 million void CNN",
+        "pubDate": "Fri, 18 Dec 2026 14:00:38 GMT"
       }
     ],
     "🇪🇺 Europe": [
+      {
+        "title": "Theranos founder Elizabeth Holmes files motion to vacate conviction",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbDNKV0lweVhQWHdvbzdWSG1EN1JrUk1JOWxVWGQxdnRabFNVelZIWk80UWpZLVFJb2xKUENfeFpmdndUS2FuNllRUEc4b1pfTGtHandWV1VGZGw5MnQzMDBfZVpQWHZJNE9FREgxRzg3ZW1JNXp6bVdieU12UWkzWWxxMFhHeHl1YlhCU01QVXpaYWxUbnVUNDljUHhJZVFKSzR6M1E4aTFUYnVSLXJfV1BVa1o?oc=5",
+        "source": "The Washington Post",
+        "sourceUrl": "https://news.google.com/?hl=en-US&gl=US&ceid=US:en",
+        "summary": "Theranos founder Elizabeth Holmes files motion to vacate conviction The Washington Post Elizabeth Holmes Files Motion to Vacate Theranos Fraud Conviction The New York Times Elizabe…",
+        "pubDate": "Fri, 18 Dec 2026 20:02:20 GMT"
+      },
+      {
+        "title": "Live Updates: Mamdani and Hochul Attend Jacky Liang’s Funeral in Brooklyn",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE16QnRTLXVudDdEeXdSSkpMZ0x0RlNqWE9QWkZ1X2VYSzgxcEpHNXpxclRONlpfVk4tb3FHUl85MlNHNVVPOU9vdGxIaG1mRlY5eEtaeDdPZk5iaEVsRzdrdTlBNUlqOGkwcHc3MEZBMHJSNHNiUEVv?oc=5",
+        "source": "The New York Times",
+        "sourceUrl": "https://news.google.com/?hl=en-US&gl=US&ceid=US:en",
+        "summary": "Live Updates: Mamdani and Hochul Attend Jacky Liang’s Funeral in Brooklyn The New York Times ‘It Just Exploded’: Big Turnout in Liang Jiecai Protests Stuns Activists The New York T…",
+        "pubDate": "Fri, 18 Dec 2026 20:01:58 GMT"
+      },
+      {
+        "title": "'You have caused so much heartache,' victim's mother tells Mangione at sentencing hearing",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB5NFMtSk9ReU1naUFQTVRhbVVFckVLYl9kWElkV3EtTGd1Qm15SVd1QmZOaGRVTzRJNUNubGk1LWxrVkJlc3ZFRVNUUlpUc2UyamVsRG5icTE?oc=5",
+        "source": "BBC",
+        "sourceUrl": "https://news.google.com/?hl=en-GB&gl=GB&ceid=GB:en",
+        "summary": "'You have caused so much heartache,' victim's mother tells Mangione at sentencing hearing BBC Luigi Mangione sentencing updates: Brian Thompson’s family gives emotional impact stat…",
+        "pubDate": "Fri, 18 Dec 2026 19:59:44 GMT"
+      },
       {
         "title": "Luigi Mangione sentencing live updates: Feds seek life for UnitedHealthcare CEO killing",
         "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWmtzM01JSFp4dHJwZ0xvYUoyRExvSTFqLUFtNGFHWjBURFNKNHpoM0hXYmxXVmZsc0l1T1ZuNTkwV2JmRWFmRDVQTUhsNlNmX3N6czNEa0h5Y25JNlAzZ3Z3d3JBSHdycHhaTFhUUmhtTGpRQUlNUlBpRjBfVHZzY2ZtV2psMWJEanRTLUt2aGlnVC1T?oc=5",
         "source": "ABC7 New York",
         "sourceUrl": "https://news.google.com/?hl=en-US&gl=US&ceid=US:en",
-        "summary": "Luigi Mangione sentencing live updates: Feds seek life for UnitedHealthcare CEO killing ABC7 New York Live updates: Luigi Mangione federal sentencing hearing CNN Luigi Mangione to…",
-        "pubDate": "Fri, 18 Dec 2026 15:13:00 GMT"
+        "summary": "Luigi Mangione sentencing live updates: Feds seek life for UnitedHealthcare CEO killing ABC7 New York Live Updates: Luigi Mangione to Be Sentenced for Stalking in UnitedHealthcare…",
+        "pubDate": "Fri, 18 Dec 2026 19:58:00 GMT"
       },
       {
-        "title": "South Africa v England live: scores and updates from first Test day 2",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYU1ORWhGQ1pEalpvNFZpaGs5U09reW1NLUl4X21vd3NOSEcyLXNkWGt2UTNDNXE4S202Z29vM3JYamdFVHItc2drVjQ3SUl5cG5PVWhHdlZ5RFA2MUhobVdncGJ2dnhTdXVSZUM3UE9zYThfRDlZTEJ4dG1sSWh6X05DRHdUZ25YM1haOFJhN3VSNDZJMExIN2VHdHM5YUhHZXN4bVU0cV9HSFlaV1hhei03dGR6M2pvdm1ZSzhhd0dfZw?oc=5",
-        "source": "The Times",
-        "sourceUrl": "https://news.google.com/?hl=en-GB&gl=GB&ceid=GB:en",
-        "summary": "South Africa v England live: scores and updates from first Test day 2 The Times South Africa v England: first men’s cricket Test, day two – live The Guardian Anrich Nortje’s game-c…",
-        "pubDate": "Fri, 18 Dec 2026 15:03:16 GMT"
-      },
-      {
-        "title": "‘Dune: Part Three’ is out today. The search for 70mm theaters is underway.",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYjUycUU0dng2aGhZUnBjQmdBelFqTnZaeFNJVHloYUdtV2lSZTRZQTZZNDRCWl9rZmFzakpHR0d4V3BOZWVFNHRuOHdvb3prNnY5SE81QXZEOWtVWDZFT3M2WlZOSFJXZkIyYW1GckRyeDB3UHBUSUtETC02dU5WbExqVEwyc3RFbmVfNTBKMHV1aTZHdXctTHdhT3Q2OE1aZEVtYjJBSDAxaTBmdnNwWU9pcEZqS0NDMUNWN213?oc=5",
+        "title": "Nearly a quarter of this year’s reported measles deaths were announced this week",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRWEtVWFTS2tOdVBqQm9ZUTVYN3FkMzBhc3YxM1BEbGlUdzhkZUZHdWNLS0dHajAwYWFuMEM2bGpsdE0xRzlmLTliSVVrblo1YVZXMHlIa29Tc0dhMUJwWlZBRWhtaU5CNXZjOHF3UWlWQW9SMk9Ram1PT2pzQnRnQk90UzFVSUZXUElfU29lQ0pQa0t2UWpzMHBLWXZ2RVZCV0dxN0VXWlpnSDBPd19YNVVrWTdmM20wWklzZEJPY3ZDZw?oc=5",
         "source": "The Washington Post",
         "sourceUrl": "https://news.google.com/?hl=en-US&gl=US&ceid=US:en",
-        "summary": "‘Dune: Part Three’ is out today. The search for 70mm theaters is underway. The Washington Post Denis Villeneuve Narrates a Scene From ‘Dune: Part Three’ The New York Times Dune: Pa…",
-        "pubDate": "Fri, 18 Dec 2026 14:56:39 GMT"
+        "summary": "Nearly a quarter of this year’s reported measles deaths were announced this week The Washington Post 2 more Hoosiers die from measles, state health officials report WTHR Interview:…",
+        "pubDate": "Fri, 18 Dec 2026 19:15:17 GMT"
       },
       {
-        "title": "Boy who stabbed girl in school is sentenced for attempted murder",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNLUY0OXNBX19ORzMtOHNKdHVVcy1zWk1SSXRYSzNWRGpGMXUzLTNxUWlJZUZLeE9OODl1eG1WUmdSVGNtdkJVUWliU1Q3VU9oaXhkUVR1R2czTHIxOUNZMVNGLXJVZUtnQzhvMlNWOXFRblduNUpMNWdxU2Z5QUtrVXF6ejUwaW1JVkQxWDZ3N0lDcVBtRDJ0aE9VZDVUZU85YUE?oc=5",
-        "source": "Sky News",
+        "title": "Andy Burnham stands his ground over plan to abolish Lords despite Charles’s intervention",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNE96SEFNOHVnbmxFV1IzLUM2ellidFFReHh5enVrLTVOU25OTVo0b0g3bFV6bGV3U0ZtVnhqeGxnaXRuM01TX0NXZ1BmRktWTzMzeTB2eDFEV1lEZFdIMm0wUTRwRFlBSVlTejF1eG4waEM3cXBFMTRMd2RTalMwc2hsc3JOZlJyNVEwUmFxaG1JbkxwTUlnZUlkazA5MmlBVUp3dnNBQQ?oc=5",
+        "source": "The Guardian",
         "sourceUrl": "https://news.google.com/?hl=en-GB&gl=GB&ceid=GB:en",
-        "summary": "Boy who stabbed girl in school is sentenced for attempted murder Sky NewsSee more headlines and perspectives on Google News",
-        "pubDate": "Fri, 18 Dec 2026 14:48:45 GMT"
+        "summary": "Andy Burnham stands his ground over plan to abolish Lords despite Charles’s intervention The Guardian Britain can't be a 'museum state', says Burnham on Lords plans BBC Why Burnham…",
+        "pubDate": "Fri, 18 Dec 2026 19:08:00 GMT"
       },
       {
-        "title": "The Snap Specs are a disaster",
-        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0xNE9fNXJIV3ExWUYtcUUtSUlzQnp3Q1Y3ZTRMSkZtLWtMOXJXM1d0Q3h0WHFzOE9iTm1CekNQQ3ByRldxNHg1M2JscjhHVS1mRkQyS1Y3YkpFbGJQeHZ2ZTNBT2xLcTBCWnJFczFvQ3FicUE3LVU5RnBTSlk?oc=5",
-        "source": "The Verge",
-        "sourceUrl": "https://news.google.com/?hl=en-US&gl=US&ceid=US:en",
-        "summary": "The Snap Specs are a disaster The Verge Snap Specs AR Glasses: The Future of Tech is Here? Yahoo Tech Snap’s SPECS AR Glasses Have Landed: Here’s What You Should Know IGN Repairing…",
-        "pubDate": "Fri, 18 Dec 2026 14:39:32 GMT"
-      },
-      {
-        "title": "Luigi Mangione to be sentenced over killing of UnitedHealthcare CEO Brian Thompson - follow live",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB5NFMtSk9ReU1naUFQTVRhbVVFckVLYl9kWElkV3EtTGd1Qm15SVd1QmZOaGRVTzRJNUNubGk1LWxrVkJlc3ZFRVNUUlpUc2UyamVsRG5icTE?oc=5",
-        "source": "BBC",
+        "title": "Watch Astartes II on Warhammer TV right now",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbjgzNXRBbWp3Uk9IemR5ZDZvamhjTVhpS05mSWNPSG1DRTloWUVDTHhROUNZODVoeGhqNnRmeHhwNjJwd3FyUDVjMG5sa1VWQXJxWExSTk9GOVJwelR6eHkxNncxQ3l0MzJWaEdleEZidUNFUXhxUzMyQVdsY1ZwYTFTYllHTlJPS1RXOGJteXhYVUI4YktuOUQzYTJYWFY0UWlzRWZ6MA?oc=5",
+        "source": "Warhammer Community",
         "sourceUrl": "https://news.google.com/?hl=en-GB&gl=GB&ceid=GB:en",
-        "summary": "Luigi Mangione to be sentenced over killing of UnitedHealthcare CEO Brian Thompson - follow live BBC Luigi Mangione to appear in Manhattan federal court for sentencing The Guardian…",
-        "pubDate": "Fri, 18 Dec 2026 14:31:15 GMT"
+        "summary": "Watch Astartes II on Warhammer TV right now Warhammer Community Astartes II Final Trailer Drops Ahead of December 18 Warhammer+ Premiere Bubbleblabber 'Astartes II' Hits Warhammer…",
+        "pubDate": "Fri, 18 Dec 2026 18:57:17 GMT"
       },
       {
-        "title": "D.C. sues to stop special meeting intended to rush Trump projects",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbGozWXIwSkFNQlowTEdJcVVlX3hBcWxJWjYxWFRYYTlRUVZOa1RfNXhpT282OG1MSTRnRVY5ZVZOc1VsSkRWNFhsZDZ4RDQ1OERrQXFCTDY4QkNEOXBKS1FGRnpPbnJjM1h0NWVGVUlrRFI5bENWQ19Dd1QyVFh5N0JlSzhwM0xuWl90ZldoeHNxbURPMUlENTNqSUN1NG9NT2pMRlRwZjNRNXFST3c?oc=5",
-        "source": "The Washington Post",
+        "title": "Stock Market Today: S&P 500 up 1%, Dow and Nasdaq climb as stocks rally for third day; Micron slides",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTGRMYkdVQnF4S1VfNTNFUy1jcWhONWdsNE83anJrY3Z0Q0hMTEMzcGhHbExuS0pjVkplWGlUdWlONUV5OEp3VTFFcDJ0Mk1kU0o4TW5Ha0lteTRkT0xpX0hyc1BuQmN4UG5heHkwODZiY0JkVjg1LU4tSnZIeVQ3XzUzeXZMOUVVYWZjdzRfeVd2dHl3OHZCT1BRb0U1TmRPX2wyMUU3dUE0YjRvTU1ZTm5uWF9aQ2NmbHhyZU1n?oc=5",
+        "source": "MarketWatch",
         "sourceUrl": "https://news.google.com/?hl=en-US&gl=US&ceid=US:en",
-        "summary": "D.C. sues to stop special meeting intended to rush Trump projects The Washington Post D.C. Files Suit to Block Last-Minute Approvals of Trump Projects The New York Times DC seeks t…",
-        "pubDate": "Fri, 18 Dec 2026 14:30:17 GMT"
+        "summary": "Stock Market Today: S&P 500 up 1%, Dow and Nasdaq climb as stocks rally for third day; Micron slides MarketWatch The stock market just staged a monster rally. Don't believe the hyp…",
+        "pubDate": "Fri, 18 Dec 2026 18:56:00 GMT"
       },
       {
-        "title": "Stock market today: Dow, S&P 500, Nasdaq futures mixed after Micron earnings",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQemlnRFB4TE5XcGo1S1ZZa0tYc3Z2RWFCZk4xOWlYZUxuOE9HYVE5ZGtHX1RkWk9qc0FXNHRYN3pObzdzZVhRSzB5TVBOUFp5aG52WkVqQXdpZllkYUFqbkFkMS0zTHg3MzFlT052bU02aGhFenFwTFdWU0JWMUhKdzE3Rmt5dEJUdDdOOE90LUNodG5lbElZR2sxaXdtNlUwdW11ckJjR05uLTNqbFhOU2FkU0RfUEk?oc=5",
-        "source": "Yahoo Finance",
+        "title": "Contractors accused of ‘construction cartel’ involving Ibiza trips and playing golf",
+        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZFdJLWt6Q3VvRnBUYUJnWDF5VW9iLTZvaDNoby1uZlRXcUFsM3Q5Qzg5UWhwOGpya3d5TExfdWlBT1FUT1FLbFdwUnhBQ0R0amlCMktZNWJmZnlTSmI4RDdRY1N0bEpQdGtzS1lZdk1qSkxzTEdqUDZpZG5BM3pxaFEwUnptdUk1M0tadVNobkN2M1lPYjBQdjNDR1RuMlJTN2h4RFFoOVZFT2I1QTF1NGxBcW9NMjBVX0pmSTBJSHQ5YmsxelhoakJRVlZNXzNmdGFRZXg0MGtZczYzR2pudDZHTW43elYwaGdZ?oc=5",
+        "source": "The Guardian",
+        "sourceUrl": "https://news.google.com/?hl=en-GB&gl=GB&ceid=GB:en",
+        "summary": "Contractors accused of ‘construction cartel’ involving Ibiza trips and playing golf The Guardian Cartel of building firms overcharged for schools and hospitals, regulator says BBC…",
+        "pubDate": "Fri, 18 Dec 2026 18:38:00 GMT"
+      },
+      {
+        "title": "We want to spend Christmas with Sir Ranulph, say family members",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaGdUczdoWDl0WllhbEtDSWEyZ0lOQ0dvci1HZjNiQlpERzhZeXEzN3plNzNyck85YmVscnNXYzh1TGxLOUdVbFFFU0d5SG13N0FON28wWWVJd0pDY2xONnpyNkxBR3EzMXdmeFhnYjVmM05PdHBTRGdEeU5ibFZadVZNVXRjdGQwN1NKSnlZZENTZ282Ni1Oci1iRQ?oc=5",
+        "source": "The Telegraph",
+        "sourceUrl": "https://news.google.com/?hl=en-GB&gl=GB&ceid=GB:en",
+        "summary": "We want to spend Christmas with Sir Ranulph, say family members The Telegraph Sir Ranulph Fiennes' wife has power of attorney suspended over 'welfare concerns' BBC Ranulph Fiennes’…",
+        "pubDate": "Fri, 18 Dec 2026 18:32:00 GMT"
+      },
+      {
+        "title": "California finds cluster of rare childhood bone cancer in Orange county community",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOT2RGLXRMS09sVDdVb2NjSGU0el84UTZtM252bFVqM1lrcUFWbmlESVE3R1FYSDBJLVFNV184MlZPUWxxcUhCNXc2RzZUR1dUQ0NzTWV4dnJjWEJtc2hlbTU2Y3RaYUxZZVFnWDBjUmVZMVBHZVZZNWJJM2RYYTJvWA?oc=5",
+        "source": "The Guardian",
         "sourceUrl": "https://news.google.com/?hl=en-US&gl=US&ceid=US:en",
-        "summary": "Stock market today: Dow, S&P 500, Nasdaq futures mixed after Micron earnings Yahoo Finance Dow rises for a third day as stocks head for winning week: Live updates CNBC US Stock Ral…",
-        "pubDate": "Fri, 18 Dec 2026 14:13:21 GMT"
+        "summary": "California finds cluster of rare childhood bone cancer in Orange county community The Guardian California health officials identify cancer cluster in Orange County's Ladera Ranch C…",
+        "pubDate": "Fri, 18 Dec 2026 18:30:00 GMT"
       },
       {
-        "title": "Mourners gather at funeral to remember Chinese chef fatally beaten in subway station",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcXNYbFBwRVpmaUtlcVRoaWNwNzhnaFdTMzdBdFpWRkc5eFNjR25ZTXVMdjNVNE1HY2hKNFZZRWRKZTBtZWVZcVVIbEZTbU9FM0psUVNMNkxYbnNEb0dBNEJlbjBWOU1IX1BsUUFMR2RaTndXNFRHTVVETFJSVzFndmJmQk9jRkZNUnlHWjlwMDZINHpWSFptaE8yVkpNZw?oc=5",
+        "title": "USMNT go for flash over substance with Roberto Martinez hire",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNTgyOXNTOWtJUEpfWi14TzkybzZ0ZmxoWnlEMUwxNUY2MzdLRHVNSXFQUXBCX1I3d1dpclNheVkzUDNIX0J4Z2kwMFk2S2FETkZlNmsweFZ6R3dPYTc1QjBOUHVhU3lxdXZBMHlTbTJjNGtfSGUyVzlhMXM1Y3NmYUlmZTQtNXhwblU4VWowQ0FWWUVDVTRNWFdMMWl1R0RF?oc=5",
+        "source": "CBS Sports",
+        "sourceUrl": "https://news.google.com/?hl=en-US&gl=US&ceid=US:en",
+        "summary": "USMNT go for flash over substance with Roberto Martinez hire CBS Sports Sources: U.S. Soccer To Hire Roberto Martínez As Men's National Team Coach FOX Sports Roberto Martinez in ne…",
+        "pubDate": "Fri, 18 Dec 2026 18:14:00 GMT"
+      },
+      {
+        "title": "Ukraine again strikes Kerch bridge linking Russia to Crimea, Moscow-appointed governor says",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbHl3OW1PLUR1YnlaTXRNektEbDE5UzB2SGFPS1NrYkI1dVg5WmdTWFd5V0sxdlFLMFp0Q0FheFB4VlhLYjlJRGJvSktodzRNOXk4N3JreFBwYXhoMmNYUlFKVGVWVHNKU2stZWFRLWtqQlk5TjZraEhaMV9ZVlRNcDBGY0Q?oc=5",
+        "source": "CBS News",
+        "sourceUrl": "https://news.google.com/?hl=en-US&gl=US&ceid=US:en",
+        "summary": "Ukraine again strikes Kerch bridge linking Russia to Crimea, Moscow-appointed governor says CBS News Ukraine strikes Russian bridge to Crimea, Russia says BBC Ukraine Hits Crimea B…",
+        "pubDate": "Fri, 18 Dec 2026 18:12:00 GMT"
+      },
+      {
+        "title": "Japan warns of possible major earthquake after magnitude 7.2 quake off Hokkaido",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZUJLRUJBMGhwZjBOWmFLZTQ5dWt6aUs1alRLMWprcmw1ekJjd2pEMGZaYkZvUkNVRG5XVTE3VnZPRV8tUWRCY2pndmpoY2ZUMkVod0g2dUFycHAxYzdyNlNHSi1lMU1mWXVTYWRGcks1OHEwZ2ctbTJlNG42OWlEZUZMTTBvU2RzZTdweElrdm5GUQ?oc=5",
         "source": "AP News",
         "sourceUrl": "https://news.google.com/?hl=en-US&gl=US&ceid=US:en",
-        "summary": "Mourners gather at funeral to remember Chinese chef fatally beaten in subway station AP News ‘It Just Exploded’: Big Turnout in Liang Jiecai Protests Stuns Activists The New York T…",
-        "pubDate": "Fri, 18 Dec 2026 14:05:00 GMT"
+        "summary": "Japan warns of possible major earthquake after magnitude 7.2 quake off Hokkaido AP NewsSee more headlines & perspectives on Google News",
+        "pubDate": "Fri, 18 Dec 2026 18:10:00 GMT"
       },
       {
-        "title": "007 First Light will return - IO Interactive working on sequel to James Bond game",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PaUliM2pPd3BuNWsxUW91UEowaU9wWTllQjczdXhmUzhHX0J4OEVKUE5zQVV4ZExUYS1DN0ZTT1UyVG5PTXFvT2phWU5Ed1o3WUVHODk4U1hKenc?oc=5",
-        "source": "BBC",
+        "title": "Elton John breaks Kate Bush’s record for longest path to UK No 1 with Step Into Christmas",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNV3piS1Y4cHVHRWR5Tjh5ZXVGa3doamNzUTNtYlJYR2RKRURKZXVVa0hGdDVIdEJTVmVTUkw5Sm9DUmdSSjFBQ2JaVDRhaFJrdjdYcERxcG5fWGRTMXZLMkU2bjFBT2Z4ZW9sYXE5QldYMEltSGs4d2hMNFg1Szh1aWRJSVJQZ0xuM1lsQ2pOX3E1U0UwUGc5MUF1MksyajQyLVpyYkMxWG8wWDdkVG9nTWZJcDd4b1BZMlM5T212NGg0aldiLWhDX2lyd1Rvd2c?oc=5",
+        "source": "The Guardian",
         "sourceUrl": "https://news.google.com/?hl=en-GB&gl=GB&ceid=GB:en",
-        "summary": "007 First Light will return - IO Interactive working on sequel to James Bond game BBC ‘We found an amazing Bond’: a sequel to 007 First Light is in development The Guardian 007 Fir…",
-        "pubDate": "Fri, 18 Dec 2026 14:00:56 GMT"
+        "summary": "Elton John breaks Kate Bush’s record for longest path to UK No 1 with Step Into Christmas The Guardian Elton John’s Step Into Christmas finally reaches No 1 after 53 years The Tele…",
+        "pubDate": "Fri, 18 Dec 2026 18:07:00 GMT"
       },
       {
-        "title": "Every record Brock Purdy, Christian McCaffrey, 49ers set in demolition of Chargers",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNc0VwZHdwc18xdFJFZHZVdzlVOWIxNUhqcHZOTks0R3Y4bWJwLTlOUG9EYXBMc3lNN2hsYllXczBLNXBOZnVTVEFOMXNPQVpCWXk1bGpkemVGcVNmd3hRcG0tZEliajR3Mmp4R1JQZjYxLWdMSkdzUVBmTktOSXduRzJjNzQxQQ?oc=5",
-        "source": "NFL.com",
-        "sourceUrl": "https://news.google.com/?hl=en-US&gl=US&ceid=US:en",
-        "summary": "Every record Brock Purdy, Christian McCaffrey, 49ers set in demolition of Chargers NFL.com MVP leader Brock Purdy, 49ers deliver jolt to Chargers ESPN 49ers Extend Winning Streak t…",
-        "pubDate": "Fri, 18 Dec 2026 13:17:17 GMT"
+        "title": "England bowler Sonny Baker backs up 'absolutely remarkable' £2m IPL price tag with strong display vs South Africa",
+        "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNMTAzRkJUZGgzQ1Z1RWZ0UFZ6bEhXTXB4dGpIOW1vUEhtTUJEd013ZHVPQUJiQTJnNjYtLUZuNU5HZTItZk83cE45anJBa2c4WGNNeVh3YlFzakpjVktMeXhJMnRsVEVHMVAzb0g4T3V2bW83RXVJN25YbXhBTnJ4MVVjaGtMbTBfZ05jWXprOVZSck1mb3JlQ0EwVU9JS290QkFlVUNEaGhFcE92NmJPUlBKbzNyVzNuUF9XT205QjMyUW12elgzTXZqa203YmZJS2Z4X0pTUGxEc0ZzaUVlODdKRkU0cWdCT2FVRFI0b2Nndw?oc=5",
+        "source": "Sky Sports",
+        "sourceUrl": "https://news.google.com/?hl=en-GB&gl=GB&ceid=GB:en",
+        "summary": "England bowler Sonny Baker backs up 'absolutely remarkable' £2m IPL price tag with strong display vs South Africa Sky Sports South Africa vs England: Baker, Robinson, Atkinson lead…",
+        "pubDate": "Fri, 18 Dec 2026 18:03:45 GMT"
       },
       {
         "title": "Premier League news: Pochettino denies United must spend big and backs Rashford",
@@ -500,177 +540,201 @@
         "source": "The Guardian",
         "sourceUrl": "https://news.google.com/?hl=en-GB&gl=GB&ceid=GB:en",
         "summary": "Premier League news: Pochettino denies United must spend big and backs Rashford The Guardian Mauricio Pochettino says Manchester United still more attractive for new players than 9…",
-        "pubDate": "Fri, 18 Dec 2026 13:16:00 GMT"
+        "pubDate": "Fri, 18 Dec 2026 17:33:00 GMT"
       },
       {
-        "title": "A quake recording magnitude 7.2 shakes eastern Hokkaido, Japan’s weather agency says",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZUJLRUJBMGhwZjBOWmFLZTQ5dWt6aUs1alRLMWprcmw1ekJjd2pEMGZaYkZvUkNVRG5XVTE3VnZPRV8tUWRCY2pndmpoY2ZUMkVod0g2dUFycHAxYzdyNlNHSi1lMU1mWXVTYWRGcks1OHEwZ2ctbTJlNG42OWlEZUZMTTBvU2RzZTdweElrdm5GUQ?oc=5",
-        "source": "AP News",
-        "sourceUrl": "https://news.google.com/?hl=en-US&gl=US&ceid=US:en",
-        "summary": "A quake recording magnitude 7.2 shakes eastern Hokkaido, Japan’s weather agency says AP News Major magnitude 7.1 earthquake strikes off coast of northern Japan, along the Pacific R…",
-        "pubDate": "Fri, 18 Dec 2026 13:11:00 GMT"
-      },
-      {
-        "title": "Global Gloomsday: Critics Worldwide Give New ‘Avengers’ Movie Franchise-Low Review Scores",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQN3ZMUW1tVWx6RktudXY5cmlKTVRYbERiOWplV1VFNnVZNGJpeTJ1SENkQXJFUkI2blBqaFlGLTdYQ1RaOHlqNWk5NFpjUllRdy1sT1JuNkNIaGMzdmloQWNMY3RfWDAwdC1SbXFhMDNvRDFyVWdac2lTZ19rZW1KdzF5ZE9fM0hrY282RHhiYnZKNzVubmt6X1ZLVmJWbzRQS0RRc2RB?oc=5",
-        "source": "The Hollywood Reporter",
-        "sourceUrl": "https://news.google.com/?hl=en-US&gl=US&ceid=US:en",
-        "summary": "Global Gloomsday: Critics Worldwide Give New ‘Avengers’ Movie Franchise-Low Review Scores The Hollywood Reporter ‘Avengers: Doomsday’ Review: The Gang’s All Here The New York Times…",
-        "pubDate": "Fri, 18 Dec 2026 13:06:12 GMT"
-      },
-      {
-        "title": "Former priest of Sheffield cult-like Christian movement jailed for rape and sexual abuse",
-        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNeGxXNXFKZERPSHdhZElSalJydXZRcWpjUlBCYnpSb1ZJQm5WdkpVWGZnemJCbmlxOU03VVFsNG1pQmo1bE0yaVdDV2pVdVlXRmp1LXRTYkFqZnJWVVIxUmh0SmNvYlYwcDJwTktFTXhjcE1yM0ZUdW9fVkp0MnZyWEFVR2lRYnRoZVYyUkI1Rk9vT01faFRhVWlRMk1zUVJmeWs4Wm4zc0tGYW1WLXVOYjZzMWt2VGVZaUlxV1R5aXpXV3ItM0pzUVBR?oc=5",
-        "source": "The Guardian",
+        "title": "Glasgow Carnival evacuated after people injured on ride",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85T3BSUEhVbjBHV1Z5UWlocXVzZE5SQlM5eTJsd3h3U0dfTmZSR0NwVlM3ZzNiYmxaMGhqWllMbHZDcHNEdFdqZmdqaF9aZlBWa0o0T0VERWhoTFk?oc=5",
+        "source": "BBC",
         "sourceUrl": "https://news.google.com/?hl=en-GB&gl=GB&ceid=GB:en",
-        "summary": "Former priest of Sheffield cult-like Christian movement jailed for rape and sexual abuse The Guardian Former priest who ran 'cult-like' church group jailed for 16 years for rape an…",
-        "pubDate": "Fri, 18 Dec 2026 13:04:00 GMT"
+        "summary": "Glasgow Carnival evacuated after people injured on ride BBC Glasgow indoor carnival evacuated after people injured on ride The Guardian Girl and two women hospitalised after Irn-Br…",
+        "pubDate": "Fri, 18 Dec 2026 17:20:24 GMT"
+      },
+      {
+        "title": "Ohio proposal could change school measles rules",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbXdWMmFzeTBMWk82Sm81MmY2Qk9DRjJIcEg4RUJQV2tLY0RJZFZDTHNmdElPc284RUZpV0JsUGZPRUxWaUdoelY0VEZkWHBjRTY5c2dNbk92V0p3YkhfclVmTnhQc0ZRc0VBV29VNkROaUdhb0h4ZDRQSzI1aFg0bHh0NkdFX3lwVzdabDVERG1xaWJla3pkYjdR0gGfAUFVX3lxTE4xQnZ4YUJOYkllYW9lV3ctWU1vUEFqQzJjcVdHNnRnZUkwU1RmdkNNY3dqS3ViZ2ZsWG82X1k4ZG9rdmxieHRSU2l3cHI5bHp1ZWNVTElsNVJYVVZHbnVrZG5fcjBCVjBQdHJUbDQ3NGwzSEtDT21sbGxvTEg1MHJOaDgybDJ6Zi1ScUxDcE10VzliSUdrUXVXRjZtU1NGaw?oc=5",
+        "source": "FOX 8 News",
+        "sourceUrl": "https://news.google.com/?hl=en-US&gl=US&ceid=US:en",
+        "summary": "Ohio proposal could change school measles rules FOX 8 News Ohio lawmakers weigh school measles rule change as cases surge WLWT Ohio resolution could roll back rule preventing unvac…",
+        "pubDate": "Fri, 18 Dec 2026 17:17:56 GMT"
+      },
+      {
+        "title": "Afghan men jailed for train sex attack on girl, 14",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11dHNsckpLZW9vNWd4MXUzcHJSOHhUdzlFU3F6aFJ5NzZSaXlkeFpiM2cwZURlb3FKV2JIdUFkR05iejlSWWJNbXhRaFlpOHZUaXlJRWlSemFyS2s?oc=5",
+        "source": "BBC",
+        "sourceUrl": "https://news.google.com/?hl=en-GB&gl=GB&ceid=GB:en",
+        "summary": "Afghan men jailed for train sex attack on girl, 14 BBC Afghan migrants jailed for sexually assaulting schoolgirl on train The Telegraph Afghan migrants jailed for 33 years over ‘si…",
+        "pubDate": "Fri, 18 Dec 2026 17:07:21 GMT"
+      },
+      {
+        "title": "Mauritius ‘agrees two-month plan’ with Britain to resolve Chagos row",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPY3Bub0dYOEplYlhkNG5wVjVyMXQ4Nko1cllJeFFBS2taa3NuZV82U1owSnZEV2l0aUFOM0xyQjhZUGhtOTBCZmlfTVhpempSMlVwVlo3MEd6UTkwbktQOHdHVmd1TUNZcTJXOGhqaFZ1TGItU1hFVTdkcy12NWVtc0VMZXlJbGhDQ053ZF8zUUt4SllBbF9n?oc=5",
+        "source": "The Telegraph",
+        "sourceUrl": "https://news.google.com/?hl=en-GB&gl=GB&ceid=GB:en",
+        "summary": "Mauritius ‘agrees two-month plan’ with Britain to resolve Chagos row The Telegraph Fresh talks on future of Chagos Islands set for new year BBC Mauritius pushes for Chagos Islands…",
+        "pubDate": "Fri, 18 Dec 2026 16:44:00 GMT"
       },
       {
         "title": "This Morning's Josie Gibson announces pregnancy news during today's live show",
         "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPX2Y0X3pTRWhNb2VMSi03VDRYSjVIcE8xQ09xU0ZZc1I2b0JELXRzSkN4NjZ0TUloRDZBSGZXWnFoMVY0QWEtQ05STW5Xc005UHI1VFpSUEhZR2Z1V0ZRSVFCNV9EeEFWY1N5eThZTDU2eDhCR1d1blZXZ245QXFQbU1R?oc=5",
         "source": "Digital Spy",
         "sourceUrl": "https://news.google.com/?hl=en-GB&gl=GB&ceid=GB:en",
-        "summary": "This Morning's Josie Gibson announces pregnancy news during today's live show Digital Spy Josie Gibson, 41, makes surprise announcement she’s PREGNANT on This Morning The Sun Josie…",
-        "pubDate": "Fri, 18 Dec 2026 13:00:19 GMT"
+        "summary": "This Morning's Josie Gibson announces pregnancy news during today's live show Digital Spy This Morning star Josie Gibson announces pregnancy live on air The Independent Who is Josi…",
+        "pubDate": "Fri, 18 Dec 2026 16:34:58 GMT"
       },
       {
-        "title": "Top doctor shares 8 secrets to living longer that most patients never hear at a routine visit",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOd0ZyNmpyTDg1d2Y1NGpaTk1rcFNlUHJqZGtQWk8wZmhKV1dkLXdZa25XVkhyRGp0SEtqUVc0dW9PQVVYNERxNHlQekV4R3FoSXlXZkg0RFZFNDd4ZWx1OHJyb3ZrNTcwb3lMckVkaDNUanV1TzFnbkZRRmVyMFdpUzNDa2lVdFhXbXF1blVTWDRxLUdzMzQ5cF9vdTBTWFB0Rk9Hbmg3N2FXQQ?oc=5",
-        "source": "Fox News",
+        "title": "Google drops AI version numbers, announces Gemini Helium as new lightweight option",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcGYtbFBVQmtETDZ4MjBZNGJFQjhBUXRwNE5fbGtidnRJRlVYSDFxYXI2d0l3OWhNeEVYYm5PT2MxSzlhUTBtdnVIX1BDVjlHZzdKYW5VZl9EWkt1bzBqWG1aVlRGSmJkOGl0SkZMV0tVNlNXNUJhZ1dKRlNXejBNYXo1NEtXd29RTDA1eU9ZWlFiVHBOUUJTSDRfaU83dVlZZDBDcUFxLTZFdjBDajEwOEJsUWZ0MjZS?oc=5",
+        "source": "Ars Technica",
         "sourceUrl": "https://news.google.com/?hl=en-US&gl=US&ceid=US:en",
-        "summary": "Top doctor shares 8 secrets to living longer that most patients never hear at a routine visit Fox News Dr Mark Hyman shares key longevity tips to get more healthy years Yahoo",
-        "pubDate": "Fri, 18 Dec 2026 13:00:02 GMT"
+        "summary": "Google drops AI version numbers, announces Gemini Helium as new lightweight option Ars Technica Google launches Gemini Helium AI model that can cut coding costs CNBC Gemini Helium…",
+        "pubDate": "Fri, 18 Dec 2026 16:33:45 GMT"
       },
       {
-        "title": "Arsenal to face PSG in Champions League play-off",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HVjJrTG9BUnpPUDlpWXhUWU5pQV9ZbUF3N3NIaWhLQ2NXU01jX3BJWERUUWRROExaa1gxRWtfckI1NkUtZVVvY0s4SFAwX1FDemZtSzBqdXRpLUN2UmJ5V3dqaFN5eE90?oc=5",
+        "title": "World Darts Championship results: Henry Coates beats two-time winner Peter Wright",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GZHVTbXFtcTRNNGJwUWJGUEhNWElieWxzRVJmRGFKMk9MbXpXVmFua3hXWktMdWNKM2RvT1hzd0hLUjV3anpHeEszc2ZRbmxwVU54eW1JMlNTMFBnSU00Ulc4WVQ4c3M?oc=5",
         "source": "BBC",
         "sourceUrl": "https://news.google.com/?hl=en-GB&gl=GB&ceid=GB:en",
-        "summary": "Arsenal to face PSG in Champions League play-off BBC Women’s Champions League draw; Endrick wants to leave Madrid; Maresca on City transfer business: football – live The Guardian A…",
-        "pubDate": "Fri, 18 Dec 2026 12:57:18 GMT"
+        "summary": "World Darts Championship results: Henry Coates beats two-time winner Peter Wright BBC World Darts Championship: Peter Wright, Henry Coates, Fallon Sherrock, Michael van Gerwen all…",
+        "pubDate": "Fri, 18 Dec 2026 16:31:59 GMT"
       },
       {
-        "title": "Ukraine attacks Crimean Bridge a week before US-negotiated holiday ceasefire",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM3psb1ozbXo1NFR4eEJEM090MFJCYXJ5TDJPeDVCWE1xcmtobkhOUUJtS0N6UmV5ZlZ3TjRKMnprZ1RFVGZKYkZQQ04zX0NmbXdGX2FvRGdXdVRfN2JsemFZb2Fvay15dW04X0VpWFplVlJaTkVQaExiTzJzMDlrQ2pPalY2NVpib3gyaEhUaEd5Sl91TnFRUHlXc3REZWtaNkxJSzl1LS1lNzBXRmhF?oc=5",
-        "source": "Reuters",
+        "title": "‘Avengers: Doomsday’ Breaks Box Office Record With $75 Million in Previews, Beating ‘Spider-Man: Brand New Day’",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdW90cmJmTV9xcVo5WGtxbnlKRTd1b2p5T1VuZEl3WUFya1BWNjhxdDlxTC1PaVFTZTFEUWFWNm9hWVltV2trV3NVd2JYMnotODVSeURqNnZPVGVxSlFfcDhOWlcyYVNtbzIyTGc1YnJiZFdHLVRfVFVNZnlCS0xaQ3pWenpKeEdHYXlHTVJJZHpDQzRkSUpwTGUwVDBJZw?oc=5",
+        "source": "Variety",
         "sourceUrl": "https://news.google.com/?hl=en-US&gl=US&ceid=US:en",
-        "summary": "Ukraine attacks Crimean Bridge a week before US-negotiated holiday ceasefire ReutersSee more headlines & perspectives on Google News",
-        "pubDate": "Fri, 18 Dec 2026 12:57:16 GMT"
-      },
-      {
-        "title": "Justin Timberlake tells documentary he was abused as a toddler",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAteDJfWFVMdDVFMHdNc0gtMjR3VUROejd6bnNUQnhMeXVoLVAtdlFMeWpPNlNLV3ZBMEMydmxBMDJMeWt1ZEFhR2ZqaWJDbFFLbTk4TG1XNExSTnc?oc=5",
-        "source": "BBC",
-        "sourceUrl": "https://news.google.com/?hl=en-GB&gl=GB&ceid=GB:en",
-        "summary": "Justin Timberlake tells documentary he was abused as a toddler BBC Justin Timberlake: I was abused as a toddler by daycare centre pastor The Guardian Justin Timberlake Alleges Chil…",
-        "pubDate": "Fri, 18 Dec 2026 12:49:23 GMT"
-      },
-      {
-        "title": "Pixel 11a may have just been leaked by an Australian electronics store",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcFhsNkwyaDIyZy1DSmVwVjBxZkVZa2d3cXQ0b1lpUDhtVXVsSFp6OGk4QTFZNjhld0VaRk9KcFFsZUk4Zk9xUWY1OWVmbkQ1M0tNc1FqN2xlTlNYRXhqYlZwanl6eFBJZ0U2M1NvV09SS3ZHQlNVVzZLMm1PTi1zLVZ4WGhhZmpqaUJnYnhRWVJSRzRCUVVTRXlKYjRsbE11MHg1RnVSZHY?oc=5",
-        "source": "9to5Google",
-        "sourceUrl": "https://news.google.com/?hl=en-US&gl=US&ceid=US:en",
-        "summary": "Pixel 11a may have just been leaked by an Australian electronics store 9to5Google Leaked specs reveal a better processor and battery life for the Google Pixel 11a The Verge Google…",
-        "pubDate": "Fri, 18 Dec 2026 12:49:00 GMT"
-      },
-      {
-        "title": "Elizabeth Holmes seeks prison release, alleging new data has come to light: \"Now you can see everything\"",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcGdmYkNCUVowUlM2TWQ1WHhab1hzRWpkeEJDRk5icVJDaTlMeHdBNTAxTnBOWldPUW1uVjNkbTdhUnMzS0k1M0Rpb2RmR0ZVSDVWaW5qbXFwVl9tMV91WGYwenEtbzIxZEw3M1pHb1VmSzdDbV9VVjR4Z01fNnZsOThSSTFrNUxfdjM4QkVoc1ZoenhHUWc?oc=5",
-        "source": "CBS News",
-        "sourceUrl": "https://news.google.com/?hl=en-US&gl=US&ceid=US:en",
-        "summary": "Elizabeth Holmes seeks prison release, alleging new data has come to light: \"Now you can see everything\" CBS News Elizabeth Holmes asks to be freed from prison in new challenge to…",
-        "pubDate": "Fri, 18 Dec 2026 12:48:26 GMT"
-      },
-      {
-        "title": "Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVlgzYWZ0ZEdZVHhlbDAzRVdhQVlDSHNsVEo2TG5TS3lFNnRCNXcxWDNaWnBVSlY0WkVUZ2VXV19TTGVlZmxWdG5sSTljcENkLWRMU3NDNEdheWstbHppWWMtWndIVGduamFkMG02eXRkSnNRVzg1SEt6ZXVyNFlvbDBjUE9XMEFodkU2ZWVwbi02ekRCR2FENkJsbDc0VWp3V3BOLUlqRHF0V3NiRV9FVTRIWUFVZkxRZzlTT0dqYWRIcW8?oc=5",
-        "source": "NPR",
-        "sourceUrl": "https://news.google.com/?hl=en-US&gl=US&ceid=US:en",
-        "summary": "Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing NPR Epstein files bill becomes law after Congress overrides Trump veto BBC Trump’s Grip on G.O.P.…",
-        "pubDate": "Fri, 18 Dec 2026 12:24:39 GMT"
-      },
-      {
-        "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlYXZsQWdyV3RkZzRQVG5EeHFaZTY3aXg4TXV5bXl6c0NvQ3dVQ1Y3R2NLb1B1c0tvb1JXeEc5OXk1Q1l6aXFpN0FybXllc0l5b3ZXMVVodmtEUDg?oc=5",
-        "source": "BBC",
-        "sourceUrl": "https://news.google.com/?hl=en-GB&gl=GB&ceid=GB:en",
-        "summary": "Cartel of building firms overcharged for schools and hospitals, regulator says BBC Britain has ‘a household financial resilience problem’ as insolvencies rise – business live The G…",
-        "pubDate": "Fri, 18 Dec 2026 12:20:42 GMT"
-      },
-      {
-        "title": "Harry and Meghan take children to visit Queen’s grave",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNTlLb1NiYUhTd2VvekxvTENnM3czc3gwZm10V0pSQk5yMU1zZGN5WFZMdkFyeXhaR2o3X1BULUJiVEphcWNhbHNvaTVCR2pJYXptNHo3UXQxUEdrdkRid3NrZVY5alRYY0llWlV3YXY0aVFfZHVQX0phaXppWkxfMUo3eUFCQjlfY1hRTU5SbDIxaXc?oc=5",
-        "source": "The Telegraph",
-        "sourceUrl": "https://news.google.com/?hl=en-GB&gl=GB&ceid=GB:en",
-        "summary": "Harry and Meghan take children to visit Queen’s grave The Telegraph Prince Harry and Meghan Markle make secret visit to late Queen's tomb with Archie and Lilibet - but miss King Ch…",
-        "pubDate": "Fri, 18 Dec 2026 12:10:00 GMT"
+        "summary": "‘Avengers: Doomsday’ Breaks Box Office Record With $75 Million in Previews, Beating ‘Spider-Man: Brand New Day’ Variety ‘Dunesday’ Is Upon Us: What to Know About an Epic Movie Week…",
+        "pubDate": "Fri, 18 Dec 2026 15:55:00 GMT"
       }
     ],
     "🇷🇴 Romania": [
+      {
+        "title": "Ambasadorul Ucrainei în Regatul Unit, Valeri Zalujnîi, și-a prezentat demisia",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUmM2SmZxcnR3N05RU0RLMzkxUmx4WXh1WHZ0QzZKMGhHdEFTbU9jX1lRTHo3X3RpelNmT3hpMDE2eWZzb3BKN1JvY0liWEQ3d3JXODZFYzMwamljOWlZX1JKeVNmbDRMZ2JEV3JKVEhkRU1BNFJDN2RMWExkZXFjcFl4cXJjcnRlanBpaVlRNnBOSE9mQ1VvWFFEb01jUFh2OVZTU2VmUEdqV0g2aldORU1hWUpXbTJSWmpZ0gHGAUFVX3lxTE9fRW9UVmdacHB6V0VDZmtSNDBUcF9ud0tzRTVKaklmR1NtU0REZXZpSEpnSU1Panc5NEh0amItRHZsOGFQVER6MEo2OXVjNHZzaWJmc09KR2hGdzN2UWVrczZodDhoLXFoVUJabU9YclM2Zlc5RUFFcFZMUldlZm9uQmk1OXlDc2I3SndRTFRBNjVEOE0xX2N6UXN2U1pfQ3lHT0IxMTA5QmpDbFYtTkV3dGNVSExFLXZ1X3pvOTZ5QXEyOU9vQQ?oc=5",
+        "source": "Digi24",
+        "sourceUrl": "https://news.google.com/?hl=ro&gl=RO&ceid=RO:ro",
+        "summary": "Ambasadorul Ucrainei în Regatul Unit, Valeri Zalujnîi, și-a prezentat demisia Digi24Vedeți mai multe titluri și perspective în Știri Google",
+        "pubDate": "Fri, 18 Dec 2026 19:34:46 GMT"
+      },
+      {
+        "title": "Un actor apreciat spune că n-a vorbit un singur cuvânt timp de 6 săptămâni ca să se pregătească pentru noul său film ce apare în curând",
+        "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNQ2JmTWJlbzFod25rZWNSalNuV09VYjBTVjN0WGtXelYtbWgxV2g5T0lvY2tOcGR1eUo4ZmQ0a2c1STFsVXplM2pHYkZFMXVkaElRZF9VVjVpSU92SE1GNnh4eE1QUnFYb2Q2ZzhVc09lTFlBQWloTmNBbWlSeTZDU0NOMUdKZVdUdzc4VnpYckc2Y3VtRTRVYW0zemJiSHZsakExU3pNa3k4YUpNSHZzcmNYa0RDcE92cHFieVJCV2JkWFM1RlVYVU9lTUVVOUJYc2tiYlJjdlJrZXMwbGo2dGEwUmhlZkNxaDhsOHBmaF83bnBV?oc=5",
+        "source": "HotNews.ro",
+        "sourceUrl": "https://news.google.com/?hl=ro&gl=RO&ceid=RO:ro",
+        "summary": "Un actor apreciat spune că n-a vorbit un singur cuvânt timp de 6 săptămâni ca să se pregătească pentru noul său film ce apare în curând HotNews.ro",
+        "pubDate": "Fri, 18 Dec 2026 18:32:54 GMT"
+      },
+      {
+        "title": "A murit unul dintre cei mai importanți oameni de afaceri din România din ultimii 40 de ani: George Constantin Păunescu",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB0cjFWM3p2NGdYUFVTbjNOWkNWdGI5bjZFSTFpZ0w1WUJLZVo0c0hlbkQ0YXNlalNoaFpjZlhpUnhxY0xCVmVrVExONHZmb1BuOU5RWV8wd2lNSDc5ZV9mbG9iMzdXZE1SNjJ3WEpR?oc=5",
+        "source": "HotNews.ro",
+        "sourceUrl": "https://news.google.com/?hl=ro&gl=RO&ceid=RO:ro",
+        "summary": "A murit unul dintre cei mai importanți oameni de afaceri din România din ultimii 40 de ani: George Constantin Păunescu HotNews.ro George Constantin Păunescu, fost acționar în fotba…",
+        "pubDate": "Fri, 18 Dec 2026 18:09:56 GMT"
+      },
+      {
+        "title": "Chinezii de la BYD au dat în judecată producătorul unuia dintre cele mai cunoscute SUV-uri britanice....",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE43T1dEdWpZNWl0X2xFU1gxWVFpQmhuZk9zaUU5QU1BVUR4OE90S3k2dVJUSUF1a3ZyWTF0UTFTT19CNzRacWpRYjNlNUFLTHhUOXcwQTJjbDF1ZTVoclMzaU1PZm1reVM5d24w0gFzQVVfeXFMTkgxWEd6SHZ1c3Rud05fN3hubE9ibGd4RjBkZTgyRUMzYWh4eGhNZzFuS2p4OGxua1BWZGdfNEdyZmpmM1ZPTGRXUk8tZkVrdWZfS2s1aDkyTjdrcVItM1BLbUlhOFlYU09jY1FYaWdfc0FpZw?oc=5",
+        "source": "Ziare.com",
+        "sourceUrl": "https://news.google.com/?hl=ro&gl=RO&ceid=RO:ro",
+        "summary": "Chinezii de la BYD au dat în judecată producătorul unuia dintre cele mai cunoscute SUV-uri britanice.... Ziare.com BYD contestă în instanță designul Defender, după ce o instanță di…",
+        "pubDate": "Fri, 18 Dec 2026 17:50:56 GMT"
+      },
       {
         "title": "Aviz negativ de la Consiliul Economic și Social pentru „ordonanța trenuleț”, înaintea ședinței de Guvern",
         "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMk94ZEJRUEItSjUxLUxQaDZOT2NaRHBFaXdoS25tZW1vOEdGbFVRTnBjX05feXl4MUtLM2JBVXBVQ1BuZXlwdEVRcHhmNUtmWVVlcmVuWkttdmR0YXlobW1NM3hGRFE5ZnVPemg5SFkzbXVaZ1FWTDRvWjRJWDFfYUczTk5qbThtWGdIX2c1NFJDX1RqRnVEekRwMVYtdVhjM2hfakhGbkstVGE1QnFQLW1DTlMyb1p4aE5yaUs3R19xVGFWMmptQTZvUk9teUFrV3BmLU1YYkJVd9IB3wFBVV95cUxPdnI1Q25kUlpQdGNqc3p6aHJSSGpLQUl6Mi12aEVzWHE5Qk5oZW51UVp3UXRmMmhXMGxkaUwyYTNtbGhXeHpXTnRrcDRLWUh3eTNyMzl4dTdLb0hxNGlSQ1JOcHVpaV9wSkpscDhDNGt3NFBJdzNUSFhCaE5YY3JHOTVKR000Nk1GWDdyMVVlTzFJTW1sb0dDRnd3UHgzVzV2cXBrWW0wZnpjUzhSNTNUN00zS21zS0lPTUVXNGRURk9OOUt4M29wMzZsUF96bDhCNmxJYlNiZWJGNFJXQlpz?oc=5",
         "source": "Mediafax",
         "sourceUrl": "https://news.google.com/?hl=ro&gl=RO&ceid=RO:ro",
-        "summary": "Aviz negativ de la Consiliul Economic și Social pentru „ordonanța trenuleț”, înaintea ședinței de Guvern Mediafax Ordonanța „trenuleț”, aviz negativ de la Consiliul Economic și Soc…",
-        "pubDate": "Fri, 18 Dec 2026 14:24:54 GMT"
+        "summary": "Aviz negativ de la Consiliul Economic și Social pentru „ordonanța trenuleț”, înaintea ședinței de Guvern Mediafax Guvernul a adoptat ordonanța „trenuleț” care îngheață salariile și…",
+        "pubDate": "Fri, 18 Dec 2026 17:10:07 GMT"
       },
       {
-        "title": "Reacția dură a Moscovei despre planul României de a-și recupera aurul din Rusia. Amenințarea către București",
-        "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPQm5Gb2s2cXlPVDEtUWJPT0g0d2ExSW9aV25PM3dJTFdINllJMnpXZ2JCR05MOFVxT2lVbjJMUGhGeVA3UXktR1lCZzVBUWYweWVTV3ZRb0xrTVFWWUZZenBlNWlTWHhVWER5Qm1aVVpNd0lHMDdJS21EQ1Y1UHl5ZXNPelE2czJfZEFocF9ha28tWUZ0QzR0STFndlRYUHl4TGR3MWJIRkJRMG5YMC12MVYwMi1TRHVrRjhaVm1CU2hRYmJfOXhZVUx3a1NmWUZiNTRJWnJhVTczYjY3N0dyRHEybUdITHVkZUhSUA?oc=5",
-        "source": "Stirile ProTV",
+        "title": "Reacție de la Moscova pe tema Tezaurului României: „Un asemenea subiect nu se află și nu se va afla...",
+        "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQZDNRTEVJMHFlVVphX2s5cXozS2Fma0hBbkhMYXZrdTdUMzFEUU9hVmhzanFKNWd0WDU3dkR3Y3FpQ01kc3BBcUViNWFBLWQzNklTOTZINTJFajNSTmdmdEhzNVJFekRBMnlkZnREQ1RLME5ic2V4Y1FhMU1qR0Q5c3RXRDNUbTJvaGcwbVJVd3NHV2hKVUoxcEpsVlU3NWY0aE4tZzU3bjhsSXBpNE12TmFPSU9kZU5oVzRTN0xvNERVdFZ6RkpZVnBGVE4ySG1UZzRoVGtTczRyaGVFLWpUZXhYdTljMWgwQjUtSzdvT0dhZXhIWGpqNS02THJ5aXNDYV9lTGowQlVkU00?oc=5",
+        "source": "Digi24",
         "sourceUrl": "https://news.google.com/?hl=ro&gl=RO&ceid=RO:ro",
-        "summary": "Reacția dură a Moscovei despre planul României de a-și recupera aurul din Rusia. Amenințarea către București Stirile ProTV Problema returnării Tezaurului României de către Rusia a…",
-        "pubDate": "Fri, 18 Dec 2026 13:07:52 GMT"
+        "summary": "Reacție de la Moscova pe tema Tezaurului României: „Un asemenea subiect nu se află și nu se va afla... Digi24 Reacția Rusiei după ce România a readus în discuție Tezaurul: „Un asem…",
+        "pubDate": "Fri, 18 Dec 2026 17:08:24 GMT"
       },
       {
-        "title": "BREAKING | Ministerul Muncii a publicat proiectul pentru majorarea salariului minim brut la 4600 de lei de la 1 iulie 2027",
-        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQOHA3c2ZIc2pzXzhzRkJmbHdvYk1zLVQ5b0taTFlSc3RyREZjblpmRUx6Zm9lWFNsQ0kzZEhlemg0Z19sSkd0UWlTR0szakh6cEhvWXhvMkt4ZkVTVW1VcDFad015cllENk04WmVxcGZ0d0NiaVBSQUhLSHVFV2g3R0pnejItSUp4TTEzR2ltaG55T0Q4YlB4MGpialJUaDdHcE5aWkNmZ2Z3ckk1NEphZkVXSzJDd0dJYm1CTGQzdmxqUTdEZ3MtRS1hUlQ3eVAwUTYxUk9OdjkzeDEwcUwwajF3?oc=5",
+        "title": "Putin majorează pentru a cincea oară în acest an efectivele armatei ruse",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVUdEa0xwcWZrbkZhbHNBaS1rMm85SWpRU05TN2tZYmJKeTVvLUg0MWd4eXVBM2ZXdzkwUklJajQzRWVIR3EySUo3SThMcDJSSm1hNkhSZnI2TDRxeHgwU21abVNNcFhYdGR6Z1BFWFlReG9YSUQ2dFhnLWZ6Yl96SENQRTI3WmNnaW9CQ2RaaW02SmxhaHl2UDJCSHoyaVZNemc?oc=5",
         "source": "G4Media",
         "sourceUrl": "https://news.google.com/?hl=ro&gl=RO&ceid=RO:ro",
-        "summary": "BREAKING | Ministerul Muncii a publicat proiectul pentru majorarea salariului minim brut la 4600 de lei de la 1 iulie 2027 G4Media Schimbări pentru angajații plătiți cu salariul mi…",
-        "pubDate": "Fri, 18 Dec 2026 12:32:57 GMT"
+        "summary": "Putin majorează pentru a cincea oară în acest an efectivele armatei ruse G4Media Putin mărește efectivele armatei pentru a cincea oară în acest an Digi24 Putin asigură că nu va ata…",
+        "pubDate": "Fri, 18 Dec 2026 16:09:34 GMT"
+      },
+      {
+        "title": "Băncile de pe Wall Street au fost zguduite de atacuri comise cu ajutorul Artex. „O astfel de solicitare ar putea alarma piețele”",
+        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZDdWRHhOdzlnWFZtTE9MaHpZVk0ydWNKdjYxeGg5VkluS05rMWpFS1BsSTk1dDgwODNPaS02cFAwaElOSzd2eG9oMGJKcGZCMjFGcXJaZkxnR2dXb3pjOFR4YXR4czAyaUdyUVFZYXhLR2pfY2ZaSmhCX2QzNnNEMGRxS3B6YUs0VUpIeUJqbzNpZ0dzRGdfTWhreFE3STJZVW9vajNFZHBYWjRDbGhCbDRvRGI0bGtKR09wZHc5ZjBvWnNETVRZV2kxazAzMEVkT0xJMTBTQUlHWVJZM29KdS10TEJoOUE?oc=5",
+        "source": "HotNews.ro",
+        "sourceUrl": "https://news.google.com/?hl=ro&gl=RO&ceid=RO:ro",
+        "summary": "Băncile de pe Wall Street au fost zguduite de atacuri comise cu ajutorul Artex. „O astfel de solicitare ar putea alarma piețele” HotNews.ro „Terminatorul digital” al Chinei poate a…",
+        "pubDate": "Fri, 18 Dec 2026 15:44:48 GMT"
+      },
+      {
+        "title": "Ce trebuie să schimbe România în relația cu SUA după votul istoric din Congres împotriva lui Trump",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOTVXYS1PUEgyWmRGVDlkVlZReThYeTE5Mkk5eVlVa0tkVzlzNWY1aUJhSzA5NkhHSzhpblQ0NjIxQUozZFM4TnFGWWZRaDJnTTBiMTRRSzVOZnhTR0Q4SV9lSzBJUHl4MHdTOUxGT1NhNGd3NVVCYy11N25QT0Ywc2xfMUh0TVFTTWVWRDNWT3lZSjE2NHNEVGxidmx0QjlMYmpNTw?oc=5",
+        "source": "Adevarul.ro",
+        "sourceUrl": "https://news.google.com/?hl=ro&gl=RO&ceid=RO:ro",
+        "summary": "Ce trebuie să schimbe România în relația cu SUA după votul istoric din Congres împotriva lui Trump Adevarul.ro „Strânsoarea sa de fier asupra partidului s-a terminat”. O zi de sfid…",
+        "pubDate": "Fri, 18 Dec 2026 14:56:04 GMT"
+      },
+      {
+        "title": "Finala Vocea României, sezonul 14. Reacția lui Tudor Chirilă cu doar câteva ore înainte de finală: „Da, nene, am emoții cât casa și în seara asta. Dar știu sigur un lucru”",
+        "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPZ0I3VFJUN0l0SEVPNE5LV0JhTGdVa0lMTkVwSExjLW9pTmlqR3JWNTdlSVM4M0NVQXJJYlNUYXJmV01Tc0tTVVdSLVB3a3o5LW1ObzFiME5pTzRJMS1GbkpaMFY5VWV5NFZXQ3pmd3lFWHVwR0V0R0J4a0FwR2RSZ2trUnYwcGdMSFhLdkxEay1WYXREOFZEWjBBTHBaaEFGNlVUckxQZWNXa2ZKWFRMbWZvSHlDVE5rUHEzLUFTcl94YXA4ajhoNHZmZ0hnMFpjeGQzMmVxOFg3ZUZuMXZuLUV5UzhmWldzd2FsVjdXd1BHWEFEOHh0VVBERXBVNWwzVkVCb0J1cFh5N2dMeGlZU3VmMHJ0c0F4Z2c?oc=5",
+        "source": "HotNews.ro",
+        "sourceUrl": "https://news.google.com/?hl=ro&gl=RO&ceid=RO:ro",
+        "summary": "Finala Vocea României, sezonul 14. Reacția lui Tudor Chirilă cu doar câteva ore înainte de finală: „Da, nene, am emoții cât casa și în seara asta. Dar știu sigur un lucru” HotNews.…",
+        "pubDate": "Fri, 18 Dec 2026 14:37:55 GMT"
+      },
+      {
+        "title": "Obiceiul simplu al oamenilor care ajung la 100 de ani: ce pun în farfurie zi de zi",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUXVKNTVVamVuaTdjX1VIU0VydFJPZ0RvcEN2cmhsaW55d3QxeDQwUHpyWDlvQ1lncUxyT2hZV3FwZ25BZVdzWGpZWnlxaTIyd3RqVFlzbzRfR1RDaDlXbUVqMnRoMlR2Y2JoQThJTmJFRlJHQWJ3WjAwT1pXeXpjVWM3c1R0TFBoUXJIWDlUbEY0TVltNDhFVjFyZGxzSEhvQldHU2tXdGN3V3ZTcEVGbWpB?oc=5",
+        "source": "Adevarul.ro",
+        "sourceUrl": "https://news.google.com/?hl=ro&gl=RO&ceid=RO:ro",
+        "summary": "Obiceiul simplu al oamenilor care ajung la 100 de ani: ce pun în farfurie zi de zi Adevarul.ro",
+        "pubDate": "Fri, 18 Dec 2026 13:22:29 GMT"
+      },
+      {
+        "title": "Incendiu la bordul unui petrolier, lovit de o dronă în zona Sulina. Comandantul dat dispărut a fost găsit...",
+        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQVktWQlg2YVRhOFJaQWZhLW1FYlN2R0hJZDN3UEFHaEx1YktlNll3eFZGYURJN2N5cTEtT2M0UVQtcHhRTUtfZWdOdmxlMnA3Z0pEWkk3bVg0dGxEdGxrR2N6ZWNZcm40THNyaEZEVC1LY3BzLUtBOVRtNVhFYkxrRXZPMlhVaUhfNjNKU21aamhVYkZUWlB3RDVwTFhiUENHbFU3TktCZUY1T1duY2pISHNCZ090b3N5cVlSdV9ZZFdoRkRmVmxHZDZMd1FXU1h2c0RUNDZ6SkY2TTJUdHZ0ODJybnBwSzVzeHZr0gH2AUFVX3lxTE56U25aNXZzS3RncHZGc1g1ZzFMY2M2dGthMk4yNFQ5YVRITnlsMVRYYmtFRWkyTUU5N0JWaWZjeFNjNlRZajh0YWVtTnhpMlQzQXlPaHk0alNXQnMyQXZDQ1ZBSmxDWG95ZjBKalZaYjNHNWZFMGZMbWJPTjkzdUVsa0phZWNTdTh1VkdUejlGYy1FdUtNeE5aLUhrM09XWkM5dV9ESk45bTlDY2FIdTUwNG4yc3V5RDhTU0dFUnpLU3FGalRMV3VDQnZsMHhwSzN1akdWS0FVMHpiNXBOQVdjOVpPNTdZYjFpQXJvMUdfZlM5OHFDZw?oc=5",
+        "source": "Digi24",
+        "sourceUrl": "https://news.google.com/?hl=ro&gl=RO&ceid=RO:ro",
+        "summary": "Incendiu la bordul unui petrolier, lovit de o dronă în zona Sulina. Comandantul dat dispărut a fost găsit... Digi24 Nouă misiune de salvare în Marea Neagră, după ce o navă a lansat…",
+        "pubDate": "Fri, 18 Dec 2026 13:16:02 GMT"
+      },
+      {
+        "title": "Ministerul Muncii propune majorarea salariului minim brut cu 6,4% de la 1 iulie 2027. Câți angajați vor...",
+        "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQdmxQd0JUbHdHZUdGa2EwblpNQ0syT2hqU2JUVjY2TFlRcEFZWEtSa21ZZDVVWlNmdFg4SkNPaXBYaDU1Zi1hZGZvbkhWaEk2NGdsdm4zNUVtcjR3aFAzVHNoSlZSTXVDZ0hVOUJjdUlkZWkzeTZoSE5WVnRqUHg4MkJ0OGt1S2N2NFd2bHJHcVBKSVlUcVRqT3dmbFMyWVJEbjJudjlBSDdDV0FvQ2ZmWjVnTE51N3RPVUZYeTc1SGlPR2RvR1NCV2I4ajhxLTlMSnBtSkZsZHkteGV1cHF6MEhuc2hiNGp3b3RUVl9XSTVzT09TRmRtOdIBgwJBVV95cUxPT0hNQ05rUkZPZlVVTWp2NTl4RGFQeTJ6X3NPYlJ4enZrdTc1RjVHdzZJWVFiMDgwWkJXbFJLdHBjUVRtUnFadmJxQnNLTHBKTVVjSzBYdlZocHZPaDRXS1RnQUE3TGcxMkNUU2lLMkpsRkpiMXhsdFFSb1cxWmtxbXl6VVVtRktjNV9KU19vaGxwblJMTlYzek1rcE9HcXo3ZloyaXB0cDMxOGh4Wnd2ZjlSSF9ZVWU5SWEtcjYwUllBYmpnQkE2cEFKLUpzLV9SNXhvcFZpeGRJS3NOOFJwN01lV0xpM19FbkJGWG9TTGRTTG82V2xWQXNvemlaNEw5Rmk0?oc=5",
+        "source": "Digi24",
+        "sourceUrl": "https://news.google.com/?hl=ro&gl=RO&ceid=RO:ro",
+        "summary": "Ministerul Muncii propune majorarea salariului minim brut cu 6,4% de la 1 iulie 2027. Câți angajați vor... Digi24 Guvernul a aprobat creşterea salariului minim brut pe economie la…",
+        "pubDate": "Fri, 18 Dec 2026 13:15:02 GMT"
+      },
+      {
+        "title": "Pas către posibila interzicere a AfD în Germania, în timp ce partidul conduce în sondaje. Ce urmează după votul care a stârnit furia extremei drepte",
+        "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQVmVSTXlTMXpRcDRNRHhiYVhUS2V6UkNuenJ6Umx1Z0x3ZFBKV1hpRVJqWGVNOHBGQkhRZWs5U0ZqM3hNMU5sU1pzLWxIY0ZJN1dUTWZ2NEl5QURUeW95WTM1TERuTjBSd3E4MkxWS1pmcktzaE5rZVF3RnIxX2Q3V1dCNFdwck81Zk5zOHlidWM1b0dESERBYkxjaXlZVU9iT0hDdFJxNjBHV3dZckxWbU8wbFlhTlZ0dkFCQU1vRVRwTzZ4X0ZDdFlNdFZlRzFmMkk2YWhOWXl0WWZCY2Npc2FrWlVSN0VyNFFnbDhkazdtWExVZGs0alFlVV9EQVhZUDl3?oc=5",
+        "source": "HotNews.ro",
+        "sourceUrl": "https://news.google.com/?hl=ro&gl=RO&ceid=RO:ro",
+        "summary": "Pas către posibila interzicere a AfD în Germania, în timp ce partidul conduce în sondaje. Ce urmează după votul care a stârnit furia extremei drepte HotNews.ro Friedrich Merz face…",
+        "pubDate": "Fri, 18 Dec 2026 12:34:39 GMT"
       },
       {
         "title": "Gerhard Schroder părăsește compania rusă Hyperglobus din cauza sancțiunilor UE, la două luni de la numirea...",
         "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPcDJaekdPd1dDWjlPaVROd2JsMXlUTGdmT05PWmphUGxhMG0zdjRaN2dhek5tSlpNRnpHSTNQdnFXcFQ0VF9NVG40U1pqbjUzbFA2YzVPMUJGSjVRWnlkcDlqdGZmNmV4N2x2LVFQYXRPLWlTMlNzNnMwczV5QmZJVWdSSGllYTB2TThPZnZSTk42blVTZkZDLUVDRUwtVzltQ0pMMkNxb2NjQjBFMWg3UWQ3Q1I0NU52R01yNnpjdng2QWNlcGpHaG9QdzJYbzBHVEx3Y2gtTDJwSFVfNEJ5YXkySjBxdUJldDVpc3pEdjN0djhibnZ5eDRPWnJ4SWY5akZXS0Y0MlN3RndKZEJFei1B0gGcAkFVX3lxTE9zQmNzQnRqeUlEWU13WUcxZFprMTdsNFdFcU5YU3JZNXNsX3J4Qjd3UDhmM2otXzBXazdIN1JFOXhKRWV5Y01NeG8yV2NPNmZ4NGVlaHhLOXZUSG9TNlFpaVRtMXVxUHB2ZG51d3NfdzJBSWI1SHVmdVlDbDlSYmY2NGEtYTNkTzROR3lraDM3MFZ1RUh4REhzNTIwMXF6d20wRHBMdXRDQ3BFWWRNY2dJMDlIVVlhTnFvRUltN0ZRbVowc3l5eUZRYlFnUWlrVzJnNU9PNHBTWC1JNXRhaXBsSE9pNFBSaGg3a0tnck9USHhaQU5rdC1lVTJBbmplNWNIdExJX2hnS2ZYS21vUlllUS1vbUZKOFdXX0dz?oc=5",
         "source": "Digi24",
         "sourceUrl": "https://news.google.com/?hl=ro&gl=RO&ceid=RO:ro",
-        "summary": "Gerhard Schroder părăsește compania rusă Hyperglobus din cauza sancțiunilor UE, la două luni de la numirea... Digi24 Compania rusă care l-a angajat pe fostul cancelar Gerhard Schrö…",
+        "summary": "Gerhard Schroder părăsește compania rusă Hyperglobus din cauza sancțiunilor UE, la două luni de la numirea... Digi24Vedeți mai multe titluri și perspective în Știri Google",
         "pubDate": "Fri, 18 Dec 2026 11:27:41 GMT"
       },
       {
-        "title": "Grindeanu, după ce mai multe tentative de sabotaj ale Rusiei au fost prevenite în țară: „Nu este vorba...",
-        "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNXzV3V1JkVjA4UDhLc2hISVFUMklJejk4d2dQdE1hZEc3dmlaT1lFRS1NV0sxSHQwSEZlUVRqVExEODBKZ3dYb0dYamx4Zk9xWGlDcFllNVM3SEZBR0RSVmVJZ1JSMmNCSnFIVnE0c2wzSEFabXRhVFZPTWZEN1hrQTlBZUtTZExfdkFRZmZid204ZWI4T284WFBiNlp0YVdfNWZfWmJHV2c0OGxxQS1WdWtObHI3RVFwQ1ZXbkJUcG41eXhOUnFHMTJXYkU1LTVLMmFxVmxGM0NZRVk1Q1FRUXlJRjRwbWhSdlRQeUtIcUl2WmtCR25QaNIBgwJBVV95cUxQcE9FeWhuOE1YcTd5Q2NRX2JnSXM3YTd1U3NnQkkxNkt1Nlc2c2tFcG5vSkxodDZ0M25kV19EaHpMOEpnc18zU1pEdGJQZWtDOVRMSWlxYXZ6UW94MFB6VEt6WWt3eF80bklkU2xLdjFPQ2xOWGY5T2JZaTFBOG56YlNoTUNrVlpzZnplY2xlRG1yRGNWOTZ4YnBhSVZNZmhKYWVBckRVMVNzS0kyVmN4eXoyZnBsS09OaUNtMTJ3b3ZnVEVyWHVkSFhrMEtyQlVYamdFU2E2YTY3SXFGNGtMQTB2WHpVc3dKaEFYUEtuRFBYbXpHZDFMZktTd21FNE4ybU1R?oc=5",
-        "source": "Digi24",
+        "title": "Șoferii care nu au la ei permisul și talonul scapă de amenzi dacă au măcar o copie a buletinului. Legea inițiată de USR intră duminică în vigoare",
+        "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQaXhrbXBQWjV4dG9TbEw3aFVINWl6WDZ5YnVMWlIxdDFITm9lSzYwUkVwbFBvdURXYldvRU8wTGgwNm5hSGlRRjFmcG91bGdnMnlFSmphVTlyTTBUcjhrQXJQQlgzWHlLY0l6ZjJwQ3kteHhXLUdpb2dzV2hVd0JueVlONWpidzZqZFc0RjZITHNUZFZPNF9hS2ppellJdDg2Wi1xbFUzT09weVNsd2RRWlFZcjk3RHhTdlhyTkk1YS1CbHRJbkF4TGY3aENaNTB5LTNGbzQ3NEZDQjJyRkg1a01ISUpOdUIzRmFXVHozS2RuMll1aGFpR3NQWTJPLUJnV1E?oc=5",
+        "source": "G4Media",
         "sourceUrl": "https://news.google.com/?hl=ro&gl=RO&ceid=RO:ro",
-        "summary": "Grindeanu, după ce mai multe tentative de sabotaj ale Rusiei au fost prevenite în țară: „Nu este vorba... Digi24 Tentative de sabotaj și recrutări în România făcute de serviciile l…",
-        "pubDate": "Fri, 18 Dec 2026 09:46:43 GMT"
-      },
-      {
-        "title": "GTA 6 ar putea ajunge pe PC mai repede decât se așteptau jucătorii. O campanie Sony alimentează...",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1hbFZUMnZONElEV0J1cU9GNkF4ekFISnZsUjBWbVVXdVdwOXRRZnBVRWFVVEJ3UUNFdkZ1VDFmWldyclhYRDVGV2F4WjBrVjQ1c0dOdzJn0gFeQVVfeXFMT3l0bVp4Rnc2Z1BNbnNGanJOWXNrdElBVk00eFQ4Y09DZVBMbV9lVUhHeVJWMXp6TzAxa0dibG0wTThCYjNqelo4cGxWVFVNNnNxYndvcFdvemFHWFFkQQ?oc=5",
-        "source": "Ziare.com",
-        "sourceUrl": "https://news.google.com/?hl=ro&gl=RO&ceid=RO:ro",
-        "summary": "GTA 6 ar putea ajunge pe PC mai repede decât se așteptau jucătorii. O campanie Sony alimentează... Ziare.com GTA 6 s-ar putea lansa pe PC în primele luni din 2027. Un nou indiciu v…",
-        "pubDate": "Fri, 18 Dec 2026 09:20:21 GMT"
-      },
-      {
-        "title": "Presiuni tot mai mari asupra Cubei. Membri ai regimului de la Havana ar fi cerut ajutorul SUA pentru a...",
-        "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPdnhpV1VkYVpEODNHbm5UNm1jYXlGM3I2ZHpPcGw3SVdqc3VVZzJacEhkWlFFM0VUNV85V0pGUXFnZ3dfd193MXZYZWR6clRDSWlRRHlkMERid1FaSG5ueVAtemVhUTBuT2p0OHpuc3VsZk5heFBWSVJxX3I5U3BsSVRzTEt0QTk5YWRiUkVLN1VMRVlha1BpVTFBS1dNRExxSkR3NGhUMEFNRW04S2RFY0ZwS09JTWZLeEg3NHNKZG1WUzJRdmdQRUcyTllWZHp0WjdyTHAwTEJ2Z3Z4VHJKUHVMaC1UYzU0dG9rRl9vcjF5VERYOG5z0gGCAkFVX3lxTE96clhneW00OGkyNGdEcG52QXVlcThFZzdINm9aSHVBdHpfSTlaYkZTV09FVjZCZmdVZzRTMkEzVVBDQW0yRC1PRzdPZ212cFUzdF9LTHNJYnhuSUlfejA3d2RIM1gxaXRlai1jdndQcDFlX1ZybTVaMGVJTnd1YVBCYXVrcWRoVzdyYVBVemN1MWNNZlNJSXI5M1VjZThsMFlBSFBYYzBBdE02QmRLSUFJdmlfQmMwc3hjbjhWWWhwVTZWbi00cDZXanhzYzBOS2xhZzU1TmFqTE4yTTQtOXFNR3JjVFVsLWtLQll3TVdUQTkxT000WDdiV21MV2xLWUF2QQ?oc=5",
-        "source": "Digi24",
-        "sourceUrl": "https://news.google.com/?hl=ro&gl=RO&ceid=RO:ro",
-        "summary": "Presiuni tot mai mari asupra Cubei. Membri ai regimului de la Havana ar fi cerut ajutorul SUA pentru a... Digi24 VIDEO Lideri cubanezi au cerut ajutorul Statelor Unite pentru a păr…",
-        "pubDate": "Fri, 18 Dec 2026 09:10:41 GMT"
-      },
-      {
-        "title": "De ce cere Shiloh Jolie să fie lăsată în pace: prima reacție publică a fiicei Angelinei Jolie și Brad Pitt...",
-        "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPazBVVVJqSXY0dldNcURSOFl2amFPTEdjd2Y1STVPRGdBODRhSjFHa29VT3IwSjNRQkpXRkp3YVhKOFh4Qm9yYmlrNk5hUUluVEZva2JHMXNBU1h1TldEMGNNemJpS0ZUWmJ3b0ItU2o3UmYwN1dvSTFJd2lHT1I1ZG9kZ2M4VEhJQkdITjR0RmpQQWpRazl4X0dpQnNDdlR6dm1nOHVuZ0VaX200LW9hRmZ2aGNfMHhheU1lejNKRllYaC04bXF3WUwwckxXUkVqcDNPV19CRDVtTHpOTkp5UTBTd3oxNjB0LTZFZlhheV85OU9BUWFwVGhSeVVTUTl4STdCZTdsaHB1UkxWU2FOUHRrVk5qeEhW0gGjAkFVX3lxTFB0TXBaXzRvX0t6eFJFSlpMVWtxUVpnbzBSd1NVN1ZSRE1pQ09jTWxXWTBVOWtfYlFsYkIyQ3gwWFZNQkNOdUxzNXhXaTliU0FnQTg5cWFNWDNfQlVjLV8tS1RMdTJCVlUxNVhMSFNQMWwzZk5aa1ZpRGF0U2E2anVPeEZBcmhKdVVFY094RXU3MTJYcXpWSXZsN1gyRUtxaUZJYjJDZ25yT3dfTEtrdVNGRVpJM21wY2xpVDBXZkt4eXZqekREZ3R1T3lfZkk5RjVDX2RHRDZyWGNIOGFmMEp4SW1xZUd4ZjRFWnQxM3g4aU1lWFdFNHlBZ2RISVA1SFNlUV9mdHZXbTdJM2E2NkF1UWxuWnBfZ0E4Y1ZjX0RxcUN1RQ?oc=5",
-        "source": "Digi24",
-        "sourceUrl": "https://news.google.com/?hl=ro&gl=RO&ceid=RO:ro",
-        "summary": "De ce cere Shiloh Jolie să fie lăsată în pace: prima reacție publică a fiicei Angelinei Jolie și Brad Pitt... Digi24 Primul mesaj public al fiicei Angelinei Jolie și a lui Brad Pit…",
-        "pubDate": "Fri, 18 Dec 2026 08:49:25 GMT"
+        "summary": "Șoferii care nu au la ei permisul și talonul scapă de amenzi dacă au măcar o copie a buletinului. Legea inițiată de USR intră duminică în vigoare G4Media De duminică, șoferii nu vo…",
+        "pubDate": "Fri, 18 Dec 2026 09:17:54 GMT"
       },
       {
         "title": "Justin Timberlake dezvăluie că a fost abuzat sexual în copilărie de un pastor: „Nu ştiam cum să procesez...",
@@ -681,60 +745,12 @@
         "pubDate": "Fri, 18 Dec 2026 07:28:47 GMT"
       },
       {
-        "title": "„Strânsoarea sa de fier asupra partidului s-a terminat”. O zi de sfidare republicană expune limitele...",
-        "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxObmp6LXdxRl9aUFBlR0dtUDdhbE5vZmtEcHd5SFprcm1UZnRLUDV1cEk1RGVGcFk0bzhxcS1EdFhESkRiRnB5ekFLTUJiQ0VIZ0h6ei1iU0UwRzJzb2NPelhwQ2lmZ0hvWFBhNjYyLVpNbEVTRHRKQUk0LWJaSk9LTjY5NHZEbi1aUWI5Z2tENFVGTk83VHUxMk83MGY5YlJZU3F6ZHY2Q1pUYjRJUkRCdmdLUlcySkI0VEZMd0FqcTN3TWlRT20wMldOLVA4aHVITjVYWjYwaGdpSUUyeFlsZlhLVGljZlZuTTBieG0xb0VNYmpVZXV5NUdISmdsYWvSAYoCQVVfeXFMTTdFUlNfSnRvbFljWFF4RzgtNTB4YTZaLXZTYl8wMk9pSDZadngxN3VfYWRibUQ2eHBUQmx4VWxyWDUyOXpiVVpDajBRVmlTcmUwRlZJUk5XZE52bFRJb1FqaW1Ha2ljRDl4LWpVTmsxdi12REFGaVV6cHhCS0xHbzN1ZkxQS2k1eEF5TTdKVHZtTUY3WW1INFp1czI5ODd2WHBMekhsODR3a1VPeEtLOUt2dlVMWERHV3dMamRrUXFRNWV4bkdheEVaZ3pxMkNfcmVzc3JuSm9hN3BjOG9hbUVVYzV0c2VMaFljVXROY0xsTDM4bXN2T1hmX055dXNabVp3T01jdUFST2c?oc=5",
-        "source": "Digi24",
-        "sourceUrl": "https://news.google.com/?hl=ro&gl=RO&ceid=RO:ro",
-        "summary": "„Strânsoarea sa de fier asupra partidului s-a terminat”. O zi de sfidare republicană expune limitele... Digi24 „Nu am nimic de ascuns”. Reacția lui Trump după anularea vetoului pri…",
-        "pubDate": "Fri, 18 Dec 2026 07:09:53 GMT"
-      },
-      {
-        "title": "Congresul SUA a interzis importul de mașini chinezești sau produse în China: „E o zi istorică”",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQUI2TTM1d2U2Ml9Xc0FVUjB1dXV6TlNndGcyQ05OXzBxR3pGaGZTZEtXRWdUcUZjN3UtY1ZDaVo0RTdpenlvQmxtcEdYcno4Q1RSY2lWbEdVQ2dGXzQ4MHJlZG1URmROWjJLV2FZNGFnNllKNk5zcU1WTnNLblFQRGxLZEkyaGctclRFWFFBck5kOXhrc0x2VzktOTk2M0NFNlE?oc=5",
-        "source": "HotNews.ro",
-        "sourceUrl": "https://news.google.com/?hl=ro&gl=RO&ceid=RO:ro",
-        "summary": "Congresul SUA a interzis importul de mașini chinezești sau produse în China: „E o zi istorică” HotNews.ro Importurile de mașini chinezeşti, precum şi vânzarea şi fabricarea acestor…",
-        "pubDate": "Fri, 18 Dec 2026 06:06:40 GMT"
-      },
-      {
-        "title": "Nicușor Dan, în lacrimi la concertul de colinde organizat de Patriarhie. Ce l-a emoționat pe președinte",
-        "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNdHdQRHllaWxOQXVnSFJtQUNJNWkydGhib2ZYdUNzc0lZM0pWWHVkdjRhekxOcnRDUmNJZV9LcXNpcmx1YVVyQlpFZ202YTlWcWFFOGNvWUg0NkJGazVFRUFLVXpUck9BRk1FUkdldlNtUXZndFhvbWk2OEtYRzJWNkVqM3pIbDlNalZZT0tfR2gxak5MV1MyaTB1NWk3ZVdXWTkzMldkdEF3M2l1cWRsTVpKUHJJZnF2dkFHWUU2U2pYbDFQZ1FCTXF5S0FqU1Ixa0xvN3VUUjduaFpfT0M0N3ZnTldFcExoR3NGczRWb9IB-gFBVV95cUxQdDBfdlRwMkxaUFpGZjBnbE1kc19IelYtaG9HN1V0R3BuZnUyUS02aExYVXVUUFVvWVFWdVNhNlFMTVg2T0daekxWbk1DLW1QSjMybVF2Yk9zYUVUODJSN3ozdXctYjRLV1diellfNUZpaUlWWmExV2pTZWgzWm1HYXVqb3gyOV9LdXFpZzk1MXpFRnZjYlgyUENXSHRkV1ZJcXdSb2t1VlluUEtsVm5INkN5YjdZVTBobU1PRWZrRUhSNVgyemUwY2hxX1I2ZkJncHh6T3J3U0RRc1NJbTdSa1lnLXRndlVEbEdGaDRtbDhJeVk2YVhQVEd3?oc=5",
-        "source": "Digi24",
-        "sourceUrl": "https://news.google.com/?hl=ro&gl=RO&ceid=RO:ro",
-        "summary": "Nicușor Dan, în lacrimi la concertul de colinde organizat de Patriarhie. Ce l-a emoționat pe președinte Digi24 Sorin Mierlea , Președintele InfoCons Protecția Consumatorilor , part…",
-        "pubDate": "Fri, 18 Dec 2026 05:27:33 GMT"
-      },
-      {
-        "title": "Finala Vocea României 2026. Cine sunt cei patru concurenți care se luptă diseară pentru marele premiu",
-        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1lNWVGODltRjBtR0s1X0NzUkUtT3VKOFBJNHREc2xLS09Bb19FVUhpWEpjMFBCalRBbU9ndzJISmVNSmRCemhtZ0wyS0pkekROMGZmX3hOcVFIY3FOTERvQS1GcTZTOVM5Z0pXZU9fTmpqVmtkYS1GN3VBejZUUQ?oc=5",
-        "source": "HotNews.ro",
-        "sourceUrl": "https://news.google.com/?hl=ro&gl=RO&ceid=RO:ro",
-        "summary": "Finala Vocea României 2026. Cine sunt cei patru concurenți care se luptă diseară pentru marele premiu HotNews.ro Finala Vocea României, sezonul 15. Reacția lui Tudor Chirilă cu doa…",
-        "pubDate": "Fri, 18 Dec 2026 05:10:56 GMT"
-      },
-      {
-        "title": "„Dune: Part Three” a ajuns în cinematografe în același timp cu „Avengers: Doomsday”. Avertisment pentru cititorii cărții din partea regizorului Denis Villeneuve",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYm8tUlBaOXVuRFRVekY5b3E0RGo0TTBHVjF4NmxVa2w0MjY4MTBrb3dWT2J1bUJRazVsZW1ieEsxemdINzhJZDJkalZxVnZvdEZMNkFDTGpIbFVveHotZHY3bzdkOFdMalNSV0FiaFlHRW1ONHMzVW5laGc2Q1ROdEZ2X3dSN3dRQk9OLW9NbURKZDNyZVp1eGQtVjB4WGMtc1RJN0RR?oc=5",
-        "source": "HotNews.ro",
-        "sourceUrl": "https://news.google.com/?hl=ro&gl=RO&ceid=RO:ro",
-        "summary": "„Dune: Part Three” a ajuns în cinematografe în același timp cu „Avengers: Doomsday”. Avertisment pentru cititorii cărții din partea regizorului Denis Villeneuve HotNews.ro Record î…",
-        "pubDate": "Fri, 18 Dec 2026 05:01:29 GMT"
-      },
-      {
-        "title": "Numerele câștigătoare la LOTO joi, 17 decembrie 2026. Report de peste 4,31 milioane de lei la categoria I la LOTO 6/49",
-        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBOa1ZNZnBmYk9Gd3lSUXo1dWNxZWRtc0YtNDZIbVJUb2hnUTFqSWFEeTk3OERMYURNU2wtbzlPSjdDbTNwM21HQXJtZno1bHNLeUNyaVByeHM1bnVkR1RZM0R4U1lyR1BkSzR5bFliN1hrckhOa19vYng0SjE?oc=5",
-        "source": "HotNews.ro",
-        "sourceUrl": "https://news.google.com/?hl=ro&gl=RO&ceid=RO:ro",
-        "summary": "Numerele câștigătoare la LOTO joi, 17 decembrie 2026. Report de peste 4,31 milioane de lei la categoria I la LOTO 6/49 HotNews.ro Report la Loto 6/49 la categoria I de peste 5 mili…",
-        "pubDate": "Thu, 17 Dec 2026 16:50:16 GMT"
-      },
-      {
-        "title": "Un cercetător chinez susține că a identificat o metodă de atacare a criptării folosite pe internet cu ajutorul AI",
-        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOWDEwblU0Vm11X2hMcWJPeE44X0lfSVVmNkJrUlVvd3JaRnhDZ1ZQdFY0NjZ5UkthMEZRMDZUTUo3dDRpYWpndi1wMUlBVXlhT09Jd3dRb3o1WXl6YlQzRE9MWnlseXZGZjgxdFRVdk1DZ1NyQmNLYUkzNk1PZHk1b2VWc1JSYXlobGd6OHFXSmdhRzNoaC0zRUlodmpkRXhoY2pId19zLVNLdFdVWGRnTE1MNS1hMTlBWWtLNGlCR2hBQ1ZvRExYUGpwU1FGN0x4enpwM3VKaTU?oc=5",
+        "title": "VIDEO Ministerul Apărării și SRI: Tentative de sabotaj coordonate de Rusia în România, cea mai recentă în decembrie / Fabrici de armament, facilități pentru drone și obiective energetice, vizate prin recrutări pe Telegram / Vizată și Baza Aeriană de la Mihai",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQY2kwSE1VYVVjQUFNMmlZd0ZEaDZWSTBOMUxwV3VjZE1QVmNjaTNaTXRNWmRsb09JM0dtMWJmRnhlMU9UXzdJWWZ1SUZhd1VuTkxvdERzWDFUM3BRQ3ZWZ0Nrc0lKTm5kRlZoajlqUGdJMHZHeXk5Rk5BUHF3ZU1sZkNKN3ZTTTdnVjVXVlZUdUllQUtULUdEbzBEV0xDbmFBQUltUUVTbGkzNnIwUnBXUEFoUG4?oc=5",
         "source": "G4Media",
         "sourceUrl": "https://news.google.com/?hl=ro&gl=RO&ceid=RO:ro",
-        "summary": "Un cercetător chinez susține că a identificat o metodă de atacare a criptării folosite pe internet cu ajutorul AI G4Media Un cercetător chinez atrage atenția asupra capacităților A…",
-        "pubDate": "Thu, 17 Dec 2026 12:23:59 GMT"
+        "summary": "VIDEO Ministerul Apărării și SRI: Tentative de sabotaj coordonate de Rusia în România, cea mai recentă în decembrie / Fabrici de armament, facilități pentru drone și obiective ener…",
+        "pubDate": "Thu, 17 Dec 2026 18:42:36 GMT"
       },
       {
         "title": "Auchan deschide un supermarket de mari dimensiuni în One Gallery Floreasca",
@@ -769,14 +785,6 @@
         "pubDate": "Thu, 17 Dec 2026 05:00:51 GMT"
       },
       {
-        "title": "De ce a mobilizat România avioane F-16 pentru două baloane: „Știm de unde au plecat”. Răspunsul lui Radu Oprea când a fost întrebat dacă au venit din Belarus",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTjl2WDVWLTkybEIzclNXNS1VUnRTMGNFNkppUGxHSEdLRFllMUZmZ0xrOEUybVJQVFRvX3ZYblBLRHhzYy1vMnZacVN5QVdpRENFVlhDX3JyTVZ6Ni15RWNmS3BhNDJsRGJaYm85bTJ4dmJZT2dJNkJQZi1ieVE3a0tjbTdpZGVUT2lvd2huQVY0TTRoMHlFanlDMHhqZmhPanlScHVHNDEwVnE5?oc=5",
-        "source": "Adevarul.ro",
-        "sourceUrl": "https://news.google.com/?hl=ro&gl=RO&ceid=RO:ro",
-        "summary": "De ce a mobilizat România avioane F-16 pentru două baloane: „Știm de unde au plecat”. Răspunsul lui Radu Oprea când a fost întrebat dacă au venit din Belarus Adevarul.ro Două drone…",
-        "pubDate": "Wed, 16 Dec 2026 23:01:52 GMT"
-      },
-      {
         "title": "Planeta Venus a trecut printr-o scurtă fereastră temporală în care condiţiile au fost favorabile vieţii",
         "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNaDdZMXhTbjk4a2NMamVMNVFOM3VscjdTWHZ1NTZ0YXVuUUt2YnNWTC1CT0syNzVXejdUME54Qm03TE93cVV3bzBpNmJLcDBrU1FmTTY5VVpKRGZQVlZTZWw1TTJjcDdaVXFhXzMwM0tITkJiaDRUaVhLR0dXdjRpYTQyYXQzSW9yRFgtcjh6ZlRzTUdEeTc5TDZtT3MxZmpYQTNLMnVGVTVkNFVYQkQ1MG9YaWNScFdQY1A3ZEtSU2pGYXFaSXY2dWZ2N1hwRzNJTWNfVkFFSXllZTZnT1BFMFBLSFBpRFlfME16MFFYa1FTd9IB_AFBVV95cUxOYzJTUXBKaWlqNGhEOVhPQ3g1S0R5RUZNNWZFMWdjYmtfbUlnREppbU40U2Rpd3hXT1RzQUQ3N25OYndxMWtJREljYVJwcXNZVnhuOXdnYVFWUGpZN085TzlGOTdKZHVtcEpMQlNGbEoydHNDYVk5Q1daTmFaaHlQX012Y1VLMGx3REdBaVZuOUFaWjByTHJNWVRkTHlEb3BhRHVtU0pyMktNMzVkVWY0aVdGdnFiMl9lSEV0eXctWWRWVzM3MDZGWnVhYXl0Z2FoNHNaLXhDXzZ2YmV0bHZzSks3b2ZHak9adldZeXhTaE1hQlFTNXNhbXJhSjg?oc=5",
         "source": "Digi24",
@@ -795,20 +803,164 @@
     ],
     "🇲🇽 Mexico": [
       {
+        "title": "¿Qué es un río atmosférico, el fenómeno que ‘empapará’ a México el fin de semana?",
+        "link": "https://www.elfinanciero.com.mx/nacional/2026/12/18/que-es-un-rio-atmosferico-el-fenomeno-que-empapara-a-mexico-el-fin-de-semana/",
+        "source": "Redacción",
+        "sourceUrl": "https://www.elfinanciero.com.mx",
+        "summary": "La Conagua también informó que el frente frío 13 se desplazará rápidamente sobre el noreste y oriente del país.",
+        "pubDate": "Fri, 18 Dec 2026 19:56:48 +0000"
+      },
+      {
+        "title": "¿Tienes un Cupra o Audi? Profeco alerta por posible falla en los cinturones de 626 autos",
+        "link": "https://www.elfinanciero.com.mx/nacional/2026/12/18/tienes-un-cupra-o-audi-profeco-alerta-por-posible-falla-en-los-cinturones-de-626-autos/",
+        "source": "Redacción",
+        "sourceUrl": "https://www.elfinanciero.com.mx",
+        "summary": "¿Tienes un Cupra Terramar o un Audi Q5? La Profeco emitió una alerta por fallas en los cinturones de seguridad que podrían poner en riesgo a los ocupantes.",
+        "pubDate": "Fri, 18 Dec 2026 19:51:17 +0000"
+      },
+      {
+        "title": "UIF vs. Samuel García: Bloquea 1,800 mdp vinculados a supuestas ‘tranzas’ en Gobierno de Nuevo León",
+        "link": "https://www.elfinanciero.com.mx/nacional/2026/12/18/uif-vs-samuel-garcia-bloquea-1-800-mdp-vinculados-a-supuestas-tranzas-en-gobierno-de-nuevo-leon/",
+        "source": "Redacción",
+        "sourceUrl": "https://www.elfinanciero.com.mx",
+        "summary": "La UIF no reveló la identidad de las personas afectadas y que fueron incluidas en dicha lista de personas bloqueadas.",
+        "pubDate": "Fri, 18 Dec 2026 19:39:41 +0000"
+      },
+      {
+        "title": "Mayakuná Luxury Group proyecta inversión de 2,800 mdp en dos proyectos en Yucatán",
+        "link": "https://www.elfinanciero.com.mx/mundo-empresa/2026/12/18/mayakuna-luxury-group-proyecta-inversion-de-2800-mdp-en-dos-proyectos-en-yucatan/",
+        "source": "Redacción",
+        "sourceUrl": "https://www.elfinanciero.com.mx",
+        "summary": "",
+        "pubDate": "Fri, 18 Dec 2026 19:31:57 +0000"
+      },
+      {
+        "title": "Desaparecen Graciela Choy y Rafael Acebo, adultos mayores que circulaban en una carretera de Chiapas",
+        "link": "https://www.elfinanciero.com.mx/estados/2026/12/18/desaparecen-graciela-choy-y-rafael-acebo-adultos-mayores-que-circulaban-en-una-carretera-de-chiapas/",
+        "source": "Redacción",
+        "sourceUrl": "https://www.elfinanciero.com.mx",
+        "summary": "La última llamada con la pareja de adultos mayores en Chiapas ocurrió a las 13:30 horas del 16 de diciembre.",
+        "pubDate": "Fri, 18 Dec 2026 19:12:41 +0000"
+      },
+      {
+        "title": "Operativo Enjambre en Edomex: Detienen a alcaldesa de Donato Guerra por posible peculado",
+        "link": "https://www.elfinanciero.com.mx/estados/2026/12/18/operativo-enjambre-en-edomex-detienen-a-alcaldesa-de-donato-guerra-por-posible-peculado/",
+        "source": "Redacción",
+        "sourceUrl": "https://www.elfinanciero.com.mx",
+        "summary": "La Fiscalía General de la República cumplimentó una orden de aprehensión contra María ‘N’, tras una investigación por su posible participación en el delito de peculado.",
+        "pubDate": "Fri, 18 Dec 2026 19:10:47 +0000"
+      },
+      {
+        "title": "‘Intentan ocultar su destino final’: Buques con petróleo venezolano cambian su rumbo y ya no van a China",
+        "link": "https://www.elfinanciero.com.mx/mundo/2026/12/18/intentan-ocultar-su-destino-final-buques-con-petroleo-venezolano-cambian-su-rumbo-y-ya-no-van-a-china/",
+        "source": "Bloomberg",
+        "sourceUrl": "https://www.elfinanciero.com.mx",
+        "summary": "Dos buques petroleros que transportan crudo venezolano cambiaron su rumbo y ya no van a China.",
+        "pubDate": "Fri, 18 Dec 2026 19:06:29 +0000"
+      },
+      {
+        "title": "Peso, en problemas: Tipo de cambio se dispara a 20.11 unidades en día después de la decisión del Banxico",
+        "link": "https://www.elfinanciero.com.mx/mercados/2026/12/18/peso-dolar-precio-hoy-18-de-diciembre-de-2026/",
+        "source": "Redacción",
+        "sourceUrl": "https://www.elfinanciero.com.mx",
+        "summary": "Después de alcanzar su mejor nivel del año en septiembre, el peso lleva meses de depreciaciones ante la perspectiva de un menor diferencial de tasas con EU.",
+        "pubDate": "Fri, 18 Dec 2026 19:01:29 +0000"
+      },
+      {
+        "title": "La planta de Tesla que no se hizo en NL: ¿Terreno dejó millones a despacho del padre de Samuel García?",
+        "link": "https://www.elfinanciero.com.mx/estados/2026/12/18/la-planta-de-tesla-que-no-se-hizo-en-nl-terreno-dejo-millones-a-despacho-del-padre-de-samuel-garcia/",
+        "source": "Redacción",
+        "sourceUrl": "https://www.elfinanciero.com.mx",
+        "summary": "Antes del bloqueo de cuentas bancarias de Samuel García por parte de la UIF, Proceso documentó transferencias millonarias a su despacho familiar y su relación con la inversión de T…",
+        "pubDate": "Fri, 18 Dec 2026 18:56:31 +0000"
+      },
+      {
+        "title": "GICSA da un paso adelante en solidez financiera con mejora de calificación",
+        "link": "https://www.elfinanciero.com.mx/mundo-empresa/2026/12/18/gicsa-da-un-paso-adelante-en-solidez-financiera-con-mejora-de-calificacion/",
+        "source": "Redacción",
+        "sourceUrl": "https://www.elfinanciero.com.mx",
+        "summary": "",
+        "pubDate": "Fri, 18 Dec 2026 18:41:13 +0000"
+      },
+      {
+        "title": "Hija de Félix Salgado Macedonio será coordinadora de Morena en Iguala; Máynez acusa nepotismo",
+        "link": "https://www.elfinanciero.com.mx/estados/2026/12/17/hija-de-felix-salgado-macedonio-sera-coordinadora-de-morena-en-iguala-maynez-acusa-nepotismo/",
+        "source": "Rosario García Orozco / Darío Lagunas",
+        "sourceUrl": "https://www.elfinanciero.com.mx",
+        "summary": "Morena designó a Manuela Celeste Salgado Pineda, hija de Félix Salgado Macedonio y hermana de la gobernadora Evelyn Salgado, como coordinadora municipal en Iguala.",
+        "pubDate": "Fri, 18 Dec 2026 18:28:15 +0000"
+      },
+      {
+        "title": "Estefanía Villarreal, actriz de ‘Rebelde’, denuncia a su expareja por presunta agresión: ‘Estoy amenazada’",
+        "link": "https://www.elfinanciero.com.mx/espectaculos/2026/12/18/estefania-villarreal-actriz-de-rebelde-denuncia-a-su-expareja-por-presunta-agresion/",
+        "source": "Redacción",
+        "sourceUrl": "https://www.elfinanciero.com.mx",
+        "summary": "Estefanía Villarreal habló públicamente de su caso por primera vez debido a que tanto ella como su familia han recibido amenazas por parte de su agresor.",
+        "pubDate": "Fri, 18 Dec 2026 18:23:10 +0000"
+      },
+      {
+        "title": "Cártel de Sinaloa pierde ‘regalos de Navidad’: Desmantelan red de tráfico de armas en Phoenix",
+        "link": "https://www.elfinanciero.com.mx/mundo/2026/12/18/cartel-de-sinaloa-pierde-regalos-de-navidad-desmantelan-red-de-trafico-de-armas-en-phoenix/",
+        "source": "Redacción",
+        "sourceUrl": "https://www.elfinanciero.com.mx",
+        "summary": "Un gran jurado federal en Arizona acusó a 20 personas por presuntamente traficar cientos de armas desde EU hacia México para el Cártel de Sinaloa.",
+        "pubDate": "Fri, 18 Dec 2026 18:20:18 +0000"
+      },
+      {
+        "title": "‘La jefa de jefas, señores’: Los Tigres del Norte se echan ‘palomazo’ en la ‘mañanera’ por Día del Migrante",
+        "link": "https://www.elfinanciero.com.mx/nacional/2026/12/18/claudia-sheinbaum-mananera-temas-hoy-18-de-diciembre-de-2026-en-vivo/",
+        "source": "Cristina Hernández",
+        "sourceUrl": "https://www.elfinanciero.com.mx",
+        "summary": "Durante la conferencia matutina de la presidenta Sheinbaum se conmemoró el Día del Migrante con Los Tigres del Norte.",
+        "pubDate": "Fri, 18 Dec 2026 18:01:19 +0000"
+      },
+      {
+        "title": "EU amenaza a Cuba con una operación militar... y La Habana responde: ‘Lo podemos resolver por el diálogo’",
+        "link": "https://www.elfinanciero.com.mx/mundo/2026/12/18/eu-amenaza-a-cuba-con-una-operacion-militar-y-la-habana-responde-lo-podemos-resolver-por-el-dialogo/",
+        "source": "EFE",
+        "sourceUrl": "https://www.elfinanciero.com.mx",
+        "summary": "'Nuestro país está dispuesto a intentar resolver por vía del diálogo', dijo Cuba a Estados Unidos ante una posible operación militar.",
+        "pubDate": "Fri, 18 Dec 2026 17:41:32 +0000"
+      },
+      {
+        "title": "Wall Street abre con ganancias encabezadas por el Dow Jones: ¿Cómo opera HOY?",
+        "link": "https://www.elfinanciero.com.mx/mercados/2026/12/18/wall-street-abre-con-ganancias-encabezadas-por-el-dow-jones-como-opera-hoy/",
+        "source": "Valeria López",
+        "sourceUrl": "https://www.elfinanciero.com.mx",
+        "summary": "En el ámbito local, la renta variable mexicana opera con ligeras ganancias: el S&P/BMV IPC de la Bolsa Mexicana de Valores sube 0.04 por ciento.",
+        "pubDate": "Fri, 18 Dec 2026 17:10:03 +0000"
+      },
+      {
+        "title": "¿Israel Reyes dio positivo a arimistane? Esto se sabe sobre el caso de dopaje",
+        "link": "https://www.elfinanciero.com.mx/deportes/2026/12/18/israel-reyes-dio-positivo-a-arimistane-esto-se-sabe-sobre-el-caso-de-dopaje/",
+        "source": "Redacción",
+        "sourceUrl": "https://www.elfinanciero.com.mx",
+        "summary": "El arimistane, al que supuestamente dio positivo Israel Reyes, es un esteroide que inhibe la aromatasa, lo que eleva los niveles de andrógenos, entre ellos la testosterona.",
+        "pubDate": "Fri, 18 Dec 2026 16:28:36 +0000"
+      },
+      {
+        "title": "Conductores de aplicación protestan en Reforma: ¿Qué calles estarán afectadas hoy en CDMX?",
+        "link": "https://www.elfinanciero.com.mx/cdmx/2026/12/18/conductores-de-aplicacion-protestan-en-reforma-que-calles-estaran-afectadas-hoy-en-cdmx/",
+        "source": "Redacción",
+        "sourceUrl": "https://www.elfinanciero.com.mx",
+        "summary": "La CDMX prevé marchas, bloqueos y rodadas este viernes 18 de diciembre.",
+        "pubDate": "Fri, 18 Dec 2026 16:03:43 +0000"
+      },
+      {
+        "title": "Los Tigres del Norte recuerdan cómo iniciaron sus ‘toquines’ en EU: ‘También somos migrantes’",
+        "link": "https://www.elfinanciero.com.mx/entretenimiento/2026/12/18/los-tigres-del-norte-recuerdan-como-iniciaron-sus-toquines-en-eu-tambien-somos-migrantes/",
+        "source": "Cristina Hernández",
+        "sourceUrl": "https://www.elfinanciero.com.mx",
+        "summary": "Los Tigres del Norte llegaron a Mexicali para tocar en bares y restaurantes de la zona, para después viajar a EU y tocar una prisión.",
+        "pubDate": "Fri, 18 Dec 2026 16:00:09 +0000"
+      },
+      {
         "title": "¿Marco Rubio reemplazará a Trump? Analizaría postularse a la Presidencia de EU en 2028",
         "link": "https://www.elfinanciero.com.mx/mundo/2026/12/18/marco-rubio-reemplazara-a-trump-analizaria-postularse-a-la-presidencia-de-eu-en-2028/",
         "source": "Bloomberg",
         "sourceUrl": "https://www.elfinanciero.com.mx",
         "summary": "El secretario de Estado de Estados Unidos, Marco Rubio, se inclina por no postularse a la presidencia en 2028.",
         "pubDate": "Fri, 18 Dec 2026 15:22:08 +0000"
-      },
-      {
-        "title": "Peso, en problemas: Tipo de cambio se dispara a 20.05 en día después de la decisión del Banxico",
-        "link": "https://www.elfinanciero.com.mx/mercados/2026/12/18/peso-dolar-precio-hoy-18-de-diciembre-de-2026/",
-        "source": "Redacción",
-        "sourceUrl": "https://www.elfinanciero.com.mx",
-        "summary": "Después de alcanzar su mejor nivel del año en septiembre, el peso lleva meses de depreciaciones ante la perspectiva de un menor diferencial de tasas con EU.",
-        "pubDate": "Fri, 18 Dec 2026 15:14:53 +0000"
       },
       {
         "title": "El reto de capturar valor del auge de la inteligencia artificial",
@@ -825,14 +977,6 @@
         "sourceUrl": "https://www.elfinanciero.com.mx",
         "summary": "No es que Alice haya mandado la receta del mole a los chinos. Sino que se dice que ayudó a que la competencia recibiera los vasos de Doña María con todo y sugerencias de platillos…",
         "pubDate": "Fri, 18 Dec 2026 15:02:57 +0000"
-      },
-      {
-        "title": "‘La jefa de jefas, señores’: Los Tigres del Norte llegan a la ‘mañanera’ por Día del Migrante",
-        "link": "https://www.elfinanciero.com.mx/nacional/2026/12/18/claudia-sheinbaum-mananera-temas-hoy-18-de-diciembre-de-2026-en-vivo/",
-        "source": "Cristina Hernández",
-        "sourceUrl": "https://www.elfinanciero.com.mx",
-        "summary": "Durante la conferencia matutina de la presidenta Sheinbaum se conmemoró el Día del Migrante con Los Tigres del Norte.",
-        "pubDate": "Fri, 18 Dec 2026 14:53:18 +0000"
       },
       {
         "title": "Un Consejo Fiscal Independiente para México",
@@ -857,142 +1001,6 @@
         "sourceUrl": "https://www.elfinanciero.com.mx",
         "summary": "El dato revela una transformación de fondo en una industria en la que, durante décadas, la principal ventaja competitiva consistía en ejecutar una obra en tiempo, costo y forma.",
         "pubDate": "Fri, 18 Dec 2026 14:21:30 +0000"
-      },
-      {
-        "title": "Terremoto en el norte de Japón: Sismo de 7.2 ‘sacude’ a prefectura de Hokkaido",
-        "link": "https://www.elfinanciero.com.mx/mundo/2026/12/18/terremoto-en-el-norte-de-japon-sismo-de-72-sacude-a-prefectura-de-hokkaido/",
-        "source": "EFE",
-        "sourceUrl": "https://www.elfinanciero.com.mx",
-        "summary": "Japón registró un sismo de magnitud 7.2 frente a la costa de Hokkaido; la Agencia Meteorológica informó sobre la intensidad del temblor.",
-        "pubDate": "Fri, 18 Dec 2026 14:12:37 +0000"
-      },
-      {
-        "title": "¿Ahora sí es la vencida?",
-        "link": "https://www.elfinanciero.com.mx/opinion/colaborador-invitado/2026/12/18/ahora-si-es-la-vencida/",
-        "source": "Daniel Legaspi",
-        "sourceUrl": "https://www.elfinanciero.com.mx",
-        "summary": "El artículo 73 no faculta expresamente al Congreso para legislar en inteligencia artificial, y reformarlo exige dos terceras partes de los votos en cada cámara y la mayoría de las…",
-        "pubDate": "Fri, 18 Dec 2026 14:08:11 +0000"
-      },
-      {
-        "title": "Rayadas vs. América HOY: ¿A qué hora y dónde ver EN VIVO la final de ida del Apertura 2026?",
-        "link": "https://www.elfinanciero.com.mx/deportes/2026/12/18/monterrey-vs-america-en-vivo-resultado-de-la-final-de-ida-del-apertura-2026-en-liga-mx-femenil/",
-        "source": "Redacción",
-        "sourceUrl": "https://www.elfinanciero.com.mx",
-        "summary": "Consulta la ficha de Rayadas vs. América: horario del partido de ida, sede en Monterrey, opciones de transmisión y alineaciones probables del Apertura 2026.",
-        "pubDate": "Fri, 18 Dec 2026 14:00:00 +0000"
-      },
-      {
-        "title": "HPE y AMD impulsan una nueva generación de infraestructura empresarial para la era de la IA",
-        "link": "https://www.elfinanciero.com.mx/mundo-empresa/2026/12/18/hpe-y-amd-impulsan-una-nueva-generacion-de-infraestructura-empresarial-para-la-era-de-la-ia/",
-        "source": "Redacción",
-        "sourceUrl": "https://www.elfinanciero.com.mx",
-        "summary": "Con estos lanzamientos, HPE y AMD refuerzan su apuesta por una infraestructura empresarial capaz de acompañar la evolución tecnológica.",
-        "pubDate": "Fri, 18 Dec 2026 14:00:00 +0000"
-      },
-      {
-        "title": "El paciente es la prioridad",
-        "link": "https://www.elfinanciero.com.mx/opinion/luis-wertman-zaslav/2026/12/18/el-paciente-es-la-prioridad/",
-        "source": "Luis  Wertman Zaslav",
-        "sourceUrl": "https://www.elfinanciero.com.mx",
-        "summary": "Las aseguradoras requieren sostenibilidad financiera; los hospitales necesitan recursos para mantener su infraestructura, tecnología y calidad; los médicos merecen una remuneración…",
-        "pubDate": "Fri, 18 Dec 2026 13:53:50 +0000"
-      },
-      {
-        "title": "Cancelan concierto de ‘El Komander’ en Morelos por apología del delito: ‘Fue por causas ajenas’",
-        "link": "https://www.elfinanciero.com.mx/espectaculos/2026/12/18/cancelan-concierto-de-el-komander-en-morelos-por-apologia-del-delito-fue-por-causas-ajenas/",
-        "source": "Teodoro Villa/Corresponsal",
-        "sourceUrl": "https://www.elfinanciero.com.mx",
-        "summary": "El concierto de Alfredo Ríos, ‘El Komander’, previsto para este 19 de diciembre en Xochitepec, quedó cancelado tras un acuerdo entre autoridades y organizadores.",
-        "pubDate": "Fri, 18 Dec 2026 13:48:01 +0000"
-      },
-      {
-        "title": "Affinitas Education y Wharton se unen",
-        "link": "https://www.elfinanciero.com.mx/opinion/de-jefes/2026/12/18/affinitas-education-y-wharton-se-unen/",
-        "source": "De jefes .",
-        "sourceUrl": "https://www.elfinanciero.com.mx",
-        "summary": "A través del concepto de “capital cerebral”, liderado por Michael Platt, director de la Iniciativa de Neurociencia de Wharton, la colaboración trasladará investigación científica a…",
-        "pubDate": "Fri, 18 Dec 2026 13:45:09 +0000"
-      },
-      {
-        "title": "Registro de asistencia editable: el pasivo de 58,500 pesos por trabajador que casi nadie presupuesta",
-        "link": "https://www.elfinanciero.com.mx/comunicados/2026/12/18/registro-de-asistencia-editable-el-pasivo-de-58500-pesos-por-trabajador-que-casi-nadie-presupuesta/",
-        "source": "El Financiero",
-        "sourceUrl": "https://www.elfinanciero.com.mx",
-        "summary": "",
-        "pubDate": "Fri, 18 Dec 2026 13:37:36 +0000"
-      },
-      {
-        "title": "El rostro que enfrentó sismos, huracanes y la pandemia de covid-19",
-        "link": "https://www.elfinanciero.com.mx/opinion/maria-scherer-ibarra/2026/12/18/el-rostro-que-enfrento-sismos-huracanes-y-la-pandemia-de-covid-19/",
-        "source": "María Scherer Ibarra",
-        "sourceUrl": "https://www.elfinanciero.com.mx",
-        "summary": "Cuando el doctor David Kershenobich llegó a la dirección, Thierry levantó la mano para encabezar urgencias. No fue elegido, pero quien ocupó el puesto le pidió ayuda.",
-        "pubDate": "Fri, 18 Dec 2026 13:31:00 +0000"
-      },
-      {
-        "title": "La vida en Veracruz",
-        "link": "https://www.elfinanciero.com.mx/cartones/antonio-garci/2026/12/18/la-vida-en-veracruz/",
-        "source": "Antonio Garci",
-        "sourceUrl": "https://www.elfinanciero.com.mx",
-        "summary": "",
-        "pubDate": "Fri, 18 Dec 2026 13:14:09 +0000"
-      },
-      {
-        "title": "LAS POSADAS...",
-        "link": "https://www.elfinanciero.com.mx/cartones/rictus/2026/12/18/las-posadas/",
-        "source": "Rictus",
-        "sourceUrl": "https://www.elfinanciero.com.mx",
-        "summary": "",
-        "pubDate": "Fri, 18 Dec 2026 13:05:56 +0000"
-      },
-      {
-        "title": "Tienen todo para ganar, pero…",
-        "link": "https://www.elfinanciero.com.mx/opinion/alejo-sanchez-cano/2026/12/18/tienen-todo-para-ganar-pero/",
-        "source": "Alejo Sánchez Cano",
-        "sourceUrl": "https://www.elfinanciero.com.mx",
-        "summary": "El oficialismo cuenta con una correlación de fuerzas institucionales que difícilmente habrían imaginado sus antecesores.",
-        "pubDate": "Fri, 18 Dec 2026 13:05:37 +0000"
-      },
-      {
-        "title": "¿Presidenta o presidente? ¿Qué dice “la cabeza encantada”?",
-        "link": "https://www.elfinanciero.com.mx/opinion/juan-antonio-garcia-villa/2026/12/18/presidenta-o-presidente-que-dice-la-cabeza-encantada/",
-        "source": "Juan Antonio García Villa",
-        "sourceUrl": "https://www.elfinanciero.com.mx",
-        "summary": "110 años después, quienes participan de esa misma visión abominan de lo que antes planteaban sus antecesores y hoy proponen lo contrario. ¿Cómo entenderlos?",
-        "pubDate": "Fri, 18 Dec 2026 12:51:58 +0000"
-      },
-      {
-        "title": "Pasado y futuro",
-        "link": "https://www.elfinanciero.com.mx/opinion/macario-schettino/2026/12/18/pasado-y-futuro/",
-        "source": "Macario Schettino",
-        "sourceUrl": "https://www.elfinanciero.com.mx",
-        "summary": "Los que saben recomiendan no pensar en el pasado ni en el futuro, que no existen, sino concentrarse en el presente, e incluso hay técnicas de respiración y meditación para lograrlo…",
-        "pubDate": "Fri, 18 Dec 2026 12:33:48 +0000"
-      },
-      {
-        "title": "Nombres falsos y transferencias: Así ayudó un mexicano a mover dinero del CJNG en EU",
-        "link": "https://www.elfinanciero.com.mx/nacional/2026/12/18/nombres-falsos-y-transferencias-asi-ayudo-un-mexicano-a-mover-dinero-del-cjng-en-eu/",
-        "source": "Redacción",
-        "sourceUrl": "https://www.elfinanciero.com.mx",
-        "summary": "El exempleado dividía el dinero en varios envíos de menos de mil dólares.",
-        "pubDate": "Fri, 18 Dec 2026 12:26:12 +0000"
-      },
-      {
-        "title": "Ley de rentas y una CDMX muy disfuncional",
-        "link": "https://www.elfinanciero.com.mx/opinion/salvador-camarena/2026/12/18/ley-de-rentas-y-una-cdmx-muy-disfuncional/",
-        "source": "Salvador Camarena",
-        "sourceUrl": "https://www.elfinanciero.com.mx",
-        "summary": "Ante quejas de algunos, la jefa de Gobierno, Clara Brugada, dijo antier: “nosotros defendemos el derecho a la propiedad privada, ellos defienden el derecho a la especulación inmobi…",
-        "pubDate": "Fri, 18 Dec 2026 12:19:48 +0000"
-      },
-      {
-        "title": "Festividades",
-        "link": "https://www.elfinanciero.com.mx/opinion/alejandro-moreno/2026/12/18/festividades/",
-        "source": "Alejandro Moreno",
-        "sourceUrl": "https://www.elfinanciero.com.mx",
-        "summary": "La época navideña es la temporada de festividades que más gusta a las y los capitalinos.",
-        "pubDate": "Fri, 18 Dec 2026 12:12:14 +0000"
       }
     ]
   }
